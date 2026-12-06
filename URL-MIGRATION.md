@@ -1,6 +1,6 @@
 # URL Migration — Switching OmniTools to a Custom Domain
 
-Current base URL (no custom domain yet): `https://janhazirr7.github.io/allinone`
+Current base URL (no custom domain yet): `https://alltoolsdaily.com`
 Live site: GitHub Pages, repo `janhazirr7/allinone`.
 
 ## One-step domain switch
@@ -11,7 +11,7 @@ domain. Use the new domain **without a trailing slash** — the paths after it
 the replacement as written.
 
 ```bash
-sed -i 's|https://janhazirr7.github.io/allinone|https://example.com|g' *.html sitemap.xml robots.txt
+sed -i 's|https://alltoolsdaily.com|https://example.com|g' *.html sitemap.xml robots.txt
 ```
 
 That single command covers all of these, because they all contain the same
@@ -41,7 +41,7 @@ that one value to the new domain (with a trailing slash, as it is now).
 - [ ] `js/main.js` — `SITE_CONFIG.baseUrl` updated to the new domain.
 - [ ] Re-verify with a grep for the old domain — this must return nothing:
   ```bash
-  grep -rn "janhazirr7.github.io/allinone" --include="*.html" --include="*.xml" --include="*.txt" --include="*.js" --include="*.md" . || echo "OK: old domain not found"
+  grep -rn "github.io/allinone" --include="*.html" --include="*.xml" --include="*.txt" --include="*.js" --include="*.md" . || echo "OK: old domain not found"
   ```
 - [ ] Re-check the live site after deploy: homepage, one tool page, sitemap
   and robots.txt all load under the new domain.
