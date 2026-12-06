@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>時間長度計算機 - 兩時刻之間、加減時間 | OmniTools</title>
+<title>時間長度計算機 - 兩時刻之間、加減時間 | AllToolsDaily</title>
 <meta name="description" content="計算兩個時刻之間的期間（包含跨夜），並對任何時間加減小時與分鐘。">
 <meta name="keywords" content="時間長度計算機，兩時刻之間，時間加小時，時間減小時，跨夜班表">
-<meta name="author" content="OmniTools">
+<meta name="author" content="AllToolsDaily">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://alltoolsdaily.com/zh-TW/time-duration-calculator.html">
     <link rel="alternate" hreflang="en" href="https://alltoolsdaily.com/time-duration-calculator.html">
@@ -42,17 +42,17 @@
     <link rel="alternate" hreflang="x-default" href="https://alltoolsdaily.com/time-duration-calculator.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://alltoolsdaily.com/zh-TW/time-duration-calculator.html">
-<meta property="og:title" content="時間長度計算機 | OmniTools">
+<meta property="og:title" content="時間長度計算機 | AllToolsDaily">
 <meta property="og:description" content="計算兩個時刻之間的期間（包含跨夜），並對任何時間加減小時與分鐘。">
 <meta property="og:image" content="https://alltoolsdaily.com/og-time-duration-calculator.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="時間長度計算機 | OmniTools">
+<meta name="twitter:title" content="時間長度計算機 | AllToolsDaily">
 <meta name="twitter:description" content="計算兩個時刻之間的期間（包含跨夜），並對任何時間加減小時與分鐘。">
 <link rel="stylesheet" href="../style.css">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "OmniTools 時間長度計算機",
+  "name": "AllToolsDaily 時間長度計算機",
   "url": "https://alltoolsdaily.com/zh-TW/time-duration-calculator.html",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "All",
@@ -129,7 +129,7 @@
       "name": "我的資料會被儲存在任何地方嗎？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "不會。本計算機完全在你的瀏覽器內執行。你的時間絕不會傳送到伺服器或被 OmniTools 儲存。"
+        "text": "不會。本計算機完全在你的瀏覽器內執行。你的時間絕不會傳送到伺服器或被 AllToolsDaily 儲存。"
       }
     }
   ]
@@ -160,7 +160,7 @@
 </head>
 <body>
 <header class="site-header"><div class="container header-inner">
-<a href="index.html" class="brand-logo" aria-label="OmniTools 首頁"><div class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg></div><span class="brand-name">Omni<span>Tools</span></span></a>
+<a href="index.html" class="brand-logo" aria-label="AllToolsDaily 首頁"><div class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg></div><span class="brand-name">Omni<span>Tools</span></span></a>
 <nav aria-label="主導覽"><ul class="nav-links"><li><a href="index.html">所有工具</a></li><li><a href="age-calculator.html">年齡計算</a></li><li><a href="bmi-calculator.html">BMI 追蹤</a></li><li><a href="loan-calculator.html">貸款 EMI</a></li><li><a href="../about.html">關於</a></li></ul></nav>
 <div class="nav-actions"><select id="langSelect" aria-label="選擇語言" onchange="window.location.href=this.value">
           <option value="../time-duration-calculator.html">English</option>
@@ -227,15 +227,15 @@
 <section class="content-section"><h2 class="content-heading">計算方式</h2><p class="content-paragraph">每個時間都會先換算為自午夜起算的分鐘數。午夜本身是 0，09:00 是 540 分鐘，23:30 是 1,410 分鐘。期間就是結束值減去開始值。若差值為負數，就加上 1,440 分鐘（也就是完整一天），等同於把結束時間移到隔天。若兩個時間相同，期間就是零，因為兩者之間沒有經過任何時間。這是刻意的選擇：09:00 到 09:00 的期間視為沒有期間，而非完整的 24 小時，因為完整的一天還需要日期與時間才能明確無疑。</p><div class="formula-box"><div class="formula-expression">期間 = 結束分鐘數 − 開始分鐘數（若為負數則加 1440）</div><div class="formula-expression">推移後時間 =（基準分鐘數 ± 小時 × 60 ± 分鐘）換算至 0–1439 範圍</div><div class="formula-explanation">範例：09:00 到 17:30 = 1050 − 540 = 510 分鐘 = 8 小時 30 分鐘。22:00 到 06:00 = 360 − 1320 = −960，加上 1440 = 480 分鐘 = 8 小時，跨夜。23:30 加上 2 小時 = 1410 + 120 = 1530，減去 1440 換算 = 90 分鐘 = 01:30。</div></div><p class="content-paragraph">加減運算使用同樣的自午夜起算分鐘概念，並在兩個方向上換算。從 01:00 減去兩小時，會得到前一天的 23:00，並以不帶日期的時鐘時間顯示。由於本計算機只處理時鐘時間，無法得知日期、時區或日光節約時間的變更。跨越春季或秋季時鐘調整的期間，實際經過時間會差一小時，而跨時區的旅程需要兩端的當地時間，而不只是相減。</p></section>
 <section class="content-section"><h2 class="content-heading">同一天、跨夜與特殊情況</h2><p class="content-paragraph">最常見的困惑是，結束時間早於開始時間究竟是輸入錯誤，還是跨夜期間。本計算機一律將它視為跨夜，這符合班表、航班與活動常見的描述方式。若你其實打錯字、原意是同一天的期間，結果中的跨夜標示就是線索：請檢查結果，若它標示跨夜而你並未預期，請交換或修正時間。另一個特殊情況是兩個時間相同，結果為零。若你原意是完整的 24 小時，你需要的是以日期為基礎的計算機，而非僅以時間計算的工具，因為單憑時鐘時間無法區分零小時與 24 小時。</p><div class="data-table-wrap"><table class="data-table"><thead><tr><th>開始</th><th>結束</th><th>期間</th><th>是否跨夜？</th></tr></thead><tbody><tr><td>09:00</td><td>17:30</td><td>8 小時 30 分鐘</td><td>否</td></tr><tr><td>22:00</td><td>06:00</td><td>8 小時</td><td>是</td></tr><tr><td>23:30</td><td>01:30</td><td>2 小時</td><td>是</td></tr><tr><td>09:00</td><td>09:00</td><td>0 小時</td><td>否</td></tr></tbody></table></div><p class="content-paragraph">加減區段中的分鐘限制在 0 到 59，這會迫使你像看時鐘一樣，把多餘的分鐘進位為小時。小時最高可達 1,000，因此你可以加入相當於數天的時數，結果仍會是有效的時鐘時間，因為總數會在 24 小時時鐘上換算。這種換算對於詢問「當天是幾點」是正確的，但無法告訴你是幾月幾日：週一 10:00 加上 50 小時是週三 12:00，這裡只會顯示 12:00 的部分。</p></section>
 <section class="content-section"><h2 class="content-heading">實用用途</h2><p class="content-paragraph">輪班工作者用這種計算來核對有薪時數，特別是班表跨過午夜、簡單相減會失敗時。自由工作者與顧問用總分鐘數將工作時段換算為可計費金額，因為多數帳單都是以時薪乘以小數小時計算。旅客用加減區段來算出抵達時間、轉機停留時間，以及落地時家鄉是幾點。學生與活動主辦單位用它把一天切成區塊，例如檢查演講、休息與午餐的行程是否真的能在開始與結束時間之間完成而不超時。</p><div class="example-cards-grid"><div class="example-card"><h4 class="example-card-title">1. 發薪前核對班表</h4><p class="example-card-body">輸入班表開始與結束時間，留意跨夜標示，並用總分鐘數換算為小數小時：先將分鐘除以 60，再乘以時薪。</p></div><div class="example-card"><h4 class="example-card-title">2. 倒推規劃旅程</h4><p class="example-card-body">要找出何時出發，請使用減法選項，從必須抵達的時間減去交通時間，而非憑感覺猜測以致遲到。</p></div><div class="example-card"><h4 class="example-card-title">3. 讓活動行程切合實際</h4><p class="example-card-body">依序將每個議程的長度加到它的開始時間。若最後推移的時間晚於場地租借結束時間，行程中一定有項目需要調整。</p></div></div><p class="content-paragraph">本計算機僅處理時鐘時間，不使用日期、時區或日光節約規則。對於任何日期很重要的事，例如多日旅行、合約截止日期，或橫跨時鐘調整的薪資期間，請使用日期與時間計算機，並對照你的當地行事曆檢查結果。然而，對於日常的同一天與跨夜時鐘算術，這裡使用的自午夜起算分鐘方法完全精確。</p></section>
-<section class="content-section"><h2 class="content-heading">常見問題（FAQs）</h2><div class="faq-list"><details class="faq-item" open><summary class="faq-question">若結束時間早於開始時間會怎樣？</summary><div class="faq-answer">計算機會將它視為跨夜，也就是結束時間屬於隔天。例如 22:00 到 06:00 是 8 小時，結果會標示跨夜，讓你一眼看出。</div></details><details class="faq-item"><summary class="faq-question">若兩個時間相同會怎樣？</summary><div class="faq-answer">期間為零，因為相同的時鐘時間之間沒有經過任何時間。單憑時鐘時間無法顯示完整的 24 小時期間，因為還需要日期與時間才能確定。</div></details><details class="faq-item"><summary class="faq-question">如何對跨過午夜的時間加小時？</summary><div class="faq-answer">輸入基準時間，選擇「加」，再輸入小時與分鐘。結果會在 24 小時時鐘上換算，因此 23:30 加上 2 小時就是 01:30。</div></details><details class="faq-item"><summary class="faq-question">本計算機處理時區或日光節約時間嗎？</summary><div class="faq-answer">不處理。它只處理時鐘時間，因此不會針對時區或時鐘調整。跨越日光節約變更的期間，實際經過時間會差一小時。</div></details><details class="faq-item"><summary class="faq-question">我的資料會被儲存在任何地方嗎？</summary><div class="faq-answer">不會。本計算機完全在你的瀏覽器內執行。你的時間絕不會傳送到伺服器或被 OmniTools 儲存。</div></details></div></section>
+<section class="content-section"><h2 class="content-heading">常見問題（FAQs）</h2><div class="faq-list"><details class="faq-item" open><summary class="faq-question">若結束時間早於開始時間會怎樣？</summary><div class="faq-answer">計算機會將它視為跨夜，也就是結束時間屬於隔天。例如 22:00 到 06:00 是 8 小時，結果會標示跨夜，讓你一眼看出。</div></details><details class="faq-item"><summary class="faq-question">若兩個時間相同會怎樣？</summary><div class="faq-answer">期間為零，因為相同的時鐘時間之間沒有經過任何時間。單憑時鐘時間無法顯示完整的 24 小時期間，因為還需要日期與時間才能確定。</div></details><details class="faq-item"><summary class="faq-question">如何對跨過午夜的時間加小時？</summary><div class="faq-answer">輸入基準時間，選擇「加」，再輸入小時與分鐘。結果會在 24 小時時鐘上換算，因此 23:30 加上 2 小時就是 01:30。</div></details><details class="faq-item"><summary class="faq-question">本計算機處理時區或日光節約時間嗎？</summary><div class="faq-answer">不處理。它只處理時鐘時間，因此不會針對時區或時鐘調整。跨越日光節約變更的期間，實際經過時間會差一小時。</div></details><details class="faq-item"><summary class="faq-question">我的資料會被儲存在任何地方嗎？</summary><div class="faq-answer">不會。本計算機完全在你的瀏覽器內執行。你的時間絕不會傳送到伺服器或被 AllToolsDaily 儲存。</div></details></div></section>
 </article>
 </main>
 <footer class="site-footer"><div class="container"><div class="footer-grid">
-<div class="footer-brand-col"><a href="index.html" class="brand-logo" style="color: #ffffff;"><div class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg></div><span class="brand-name">Omni<span style="color: #60a5fa;">Tools</span></span></a><p>OmniTools 提供免費、輕量且注重隱私的線上計算機與工具，涵蓋金融、生產力與教育領域。</p></div>
+<div class="footer-brand-col"><a href="index.html" class="brand-logo" style="color: #ffffff;"><div class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg></div><span class="brand-name">Omni<span style="color: #60a5fa;">Tools</span></span></a><p>AllToolsDaily 提供免費、輕量且注重隱私的線上計算機與工具，涵蓋金融、生產力與教育領域。</p></div>
 <div><h4 class="footer-heading">熱門工具</h4><ul class="footer-links"><li><a href="age-calculator.html">年齡計算機</a></li><li><a href="bmi-calculator.html">BMI 追蹤</a></li><li><a href="loan-calculator.html">貸款 EMI 計算機</a></li><li><a href="password-generator.html">密碼產生器</a></li><li><a href="word-counter.html">字數統計</a></li></ul></div>
 <div><h4 class="footer-heading">工具集</h4><ul class="footer-links"><li><a href="percentage-calculator.html">百分比計算機</a></li><li><a href="discount-calculator.html">折扣計算機</a></li><li><a href="unit-converter.html">單位換算器</a></li><li><a href="date-calculator.html">日期差距</a></li><li><a href="case-converter.html">文字大小寫轉換器</a></li></ul></div>
 <div><h4 class="footer-heading">法律與資訊</h4><ul class="footer-links"><li><a href="../about.html">關於我們</a></li><li><a href="../contact.html">聯絡我們</a></li><li><a href="../privacy-policy.html">隱私權政策</a></li><li><a href="../terms.html">服務條款</a></li></ul></div></div>
-<div class="footer-bottom"><p>© 2026 OmniTools。版權所有。免費線上工具，人人可用。</p><div class="footer-lang-select">
+<div class="footer-bottom"><p>© 2026 AllToolsDaily。版權所有。免費線上工具，人人可用。</p><div class="footer-lang-select">
           <span>語言：</span>
           <a href="../index.html">English</a> |
           <a href="../es/index.html">Español</a> |

@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>JSON 格式化工具 - 線上美化、壓縮與驗證 JSON | OmniTools</title>
+  <title>JSON 格式化工具 - 線上美化、壓縮與驗證 JSON | AllToolsDaily</title>
   <meta name="description" content="線上格式化、美化、壓縮與驗證 JSON，錯誤訊息清楚易懂。免費且注重隱私，完全在你的瀏覽器內執行。">
   <meta name="keywords" content="JSON 格式化工具，JSON 美化工具，JSON 壓縮，JSON 驗證器，線上格式化 JSON，JSON 漂亮列印">
-  <meta name="author" content="OmniTools">
+  <meta name="author" content="AllToolsDaily">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://alltoolsdaily.com/zh-TW/json-formatter.html">
   <link rel="alternate" hreflang="en" href="https://alltoolsdaily.com/json-formatter.html">
@@ -53,7 +53,7 @@
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "OmniTools JSON 格式化工具",
+  "name": "AllToolsDaily JSON 格式化工具",
   "url": "https://alltoolsdaily.com/zh-TW/json-formatter.html",
   "applicationCategory": "DeveloperApplication",
   "operatingSystem": "All",
@@ -166,7 +166,7 @@
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="brand-logo" aria-label="OmniTools 首頁">
+      <a href="index.html" class="brand-logo" aria-label="AllToolsDaily 首頁">
         <div class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg></div>
         <span class="brand-name">Omni<span>Tools</span></span>
       </a>
@@ -214,7 +214,7 @@
     <div class="container"><div class="ad-slot ad-leaderboard" aria-label="橫幅廣告"><span class="ad-slot-placeholder-text">回應式橫幅廣告（728x90）</span></div></div>
     <section class="container tool-layout-container"><div><div class="tool-card-widget">
 <div class="widget-form-grid">
-            <div class="form-group"><label for="jsonInput" class="form-label"><span>JSON 輸入</span><span class="label-hint">必填</span></label><textarea id="jsonInput" class="form-input" rows="8" placeholder='{"name": "OmniTools", "free": true}' style="font-family: var(--font-mono);"></textarea><span class="form-help">在此貼上 JSON。本工具會檢查它、整齊格式化，或壓縮為一行。</span></div>
+            <div class="form-group"><label for="jsonInput" class="form-label"><span>JSON 輸入</span><span class="label-hint">必填</span></label><textarea id="jsonInput" class="form-input" rows="8" placeholder='{"name": "AllToolsDaily", "free": true}' style="font-family: var(--font-mono);"></textarea><span class="form-help">在此貼上 JSON。本工具會檢查它、整齊格式化，或壓縮為一行。</span></div>
           </div>
           <div id="jsonErrorBox" style="display: none; background: var(--danger-light); color: var(--danger); padding: 0.85rem 1.25rem; border-radius: var(--radius-md); border-left: 4px solid var(--danger); margin: 1rem 0 1.5rem; font-size: 0.875rem; font-weight: 500;"></div>
           <div class="widget-actions"><button type="button" class="btn btn-primary" onclick="formatJSON()">格式化／美化</button><button type="button" class="btn btn-outline" onclick="minifyJSON()">壓縮</button><button type="button" class="btn btn-outline" onclick="validateJSON()">僅驗證</button><button type="button" class="btn btn-outline" onclick="loadSampleJSON()">載入範例</button><button type="button" class="btn btn-outline" onclick="resetJSON()">重設</button></div>
@@ -233,12 +233,12 @@
     <div class="container"><div class="ad-slot ad-in-content" aria-label="文章內廣告"><span class="ad-slot-placeholder-text">回應式內容橫幅廣告（728x90 / 300x250）</span></div></div>
 <article class="container educational-content"><section class="content-section"><h2 class="content-heading">如何使用 JSON 格式化工具</h2><ol class="step-list"><li class="step-item"><div class="step-item-content"><strong>貼上你的 JSON</strong>從 API、設定檔或教學中複製 JSON，貼到大的輸入框中。</div></li><li class="step-item"><div class="step-item-content"><strong>選擇操作</strong>按下「格式化」以縮排讓它易讀，按下「壓縮」縮為一行，或按下「僅驗證」在不更動內容的情況下檢查它。</div></li><li class="step-item"><div class="step-item-content"><strong>若有錯誤，請閱讀錯誤訊息</strong>若 JSON 無效，本工具會以淺顯的文字顯示解析器的確切錯誤，讓你知道該修正什麼。</div></li><li class="step-item"><div class="step-item-content"><strong>複製結果</strong>使用「複製輸出」，將格式化或壓縮後的 JSON 帶回你的程式碼、設定檔或 API 工具。</div></li></ol></section><section class="content-section"><h2 class="content-heading">什麼是 JSON，為何排版很重要</h2><p class="content-paragraph">JSON 是 JavaScript Object Notation（JavaScript 物件表示法）的縮寫，是電腦在網路上交換結構化資料最常見的方式。API、設定檔與許多應用程式都使用 JSON，因為它易於閱讀，也容易讓機器解析。一份有效的 JSON 文件由大括號的物件、方括號的陣列、雙引號的字串、數字，以及 true、false 與 null 這些值組成。排版不會改變資料的意義，但會改變人類閱讀的難易程度。壓縮後的 JSON 移除了所有空格，體積較小、透過網路傳送較快，這也是 API 使用它的原因，但幾乎無法閱讀或除錯。美化後的 JSON 以兩個空格縮排、每行一個值，體積較大，卻能讓你在幾秒內發現缺少的逗號或錯誤的括號。</p></section><section class="content-section"><h2 class="content-heading">最常見的 JSON 錯誤</h2><ul style="margin-left: 1.5rem; margin-bottom: 1.25rem; color: #334155; line-height: 1.8;"><li>缺少或多餘的逗號：物件或陣列中除最後一項外的每一項都需要逗號，而在嚴格的 JSON 中，最後一項後面不允許有尾隨逗號。</li><li>使用單引號而非雙引號：JSON 字串必須使用雙引號，即使 JavaScript 程式碼常允許單引號。</li><li>未加引號的鍵：物件的鍵必須是加引號的字串，因此 {name: "Ana"} 是無效的，必須寫成 {"name": "Ana"}。</li><li>註解：JSON 不允許註解，因此以 // 開頭的行即使看似無害，也會導致解析失敗。</li><li>尾隨文字或多份文件：連續貼上兩個 JSON 物件是無效的；請將它們包在陣列中，或一次修正一份。</li></ul></section><section class="content-section"><h2 class="content-heading">格式化與壓縮：何時使用哪一種</h2><p class="content-paragraph">閱讀、除錯或學習 JSON 時請使用「格式化」，因為縮排能一眼揭示結構，讓巢狀關係一目了然。需要將 JSON 貼入網址、精簡的設定欄位、測試請求或訊息，且體積重要、可讀性不重要時，請使用「壓縮」。只需要是或否的答案時，例如儲存設定檔之前，請使用「僅驗證」，因為它會在不取代原始文字的情況下檢查 JSON。以上三種情況，本工具都會先解析 JSON，因此壓縮或格式化後的結果保證有效；若解析失敗，你會得到錯誤訊息，而非悄悄損毀的輸出，這正是發佈程式碼前想要的保障。</p></section><section class="content-section"><h2 class="content-heading">隱私與限制</h2><p class="content-paragraph">本格式化工具完全在你的瀏覽器內執行。你的 JSON 絕不會被上傳、記錄或分享，這很重要，因為 JSON 常包含 API 金鑰、個人資料或內部設定。絕不要將機密貼入任何你不信任的線上格式化工具，並請更換任何不慎外洩的金鑰。本工具能輕鬆處理典型的 API 回應與設定檔，但極大的文件（數十 MB）可能在瀏覽器分頁中變慢，因為解析與重新轉為字串需要記憶體。它也遵循嚴格的 JSON 規則，因此會拒絕 JavaScript 風格的額外寫法，例如尾隨逗號、單引號與註解，即使有些工具會寬鬆接受它們。</p></section><section class="content-section"><h2 class="content-heading">常見問題（FAQs）</h2><div class="faq-list"><details class="faq-item" open><summary class="faq-question">格式化與壓縮有什麼差別？</summary><div class="faq-answer">格式化會加入縮排與換行，讓人類容易閱讀 JSON。壓縮會移除所有不必要的空格與換行，讓 JSON 盡可能小，便於傳送或儲存。</div></details><details class="faq-item"><summary class="faq-question">為什麼我的 JSON 會因尾隨逗號而失敗？</summary><div class="faq-answer">嚴格的 JSON 不允許在物件或陣列的最後一項後面加上逗號。移除最後那個逗號，JSON 就能解析。</div></details><details class="faq-item"><summary class="faq-question">我可以在 JSON 中使用單引號嗎？</summary><div class="faq-answer">不行。JSON 字串與鍵必須使用雙引號。單引號在 JavaScript 程式碼中可用，但在 JSON 中無效，本工具會正確拒絕它們。</div></details><details class="faq-item"><summary class="faq-question">我的 JSON 資料會被儲存或傳送到任何地方嗎？</summary><div class="faq-answer">不會。格式化與驗證完全在你的瀏覽器內執行，因此你的資料絕不會離開你的裝置。</div></details><details class="faq-item"><summary class="faq-question">格式化會改變我的資料嗎？</summary><div class="faq-answer">不會。格式化與壓縮只改變空格與換行。只要原本的 JSON 有效，數值、鍵與結構都會保持完全相同。</div></details></div></section></article>  </main>
   <footer class="site-footer"><div class="container"><div class="footer-grid">
-        <div class="footer-brand-col"><a href="index.html" class="brand-logo" style="color: #ffffff;"><div class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg></div><span class="brand-name">Omni<span style="color: #60a5fa;">Tools</span></span></a><p>OmniTools 提供免費、輕量且注重隱私的線上計算機與工具，涵蓋金融、生產力與教育領域。</p></div>
+        <div class="footer-brand-col"><a href="index.html" class="brand-logo" style="color: #ffffff;"><div class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg></div><span class="brand-name">Omni<span style="color: #60a5fa;">Tools</span></span></a><p>AllToolsDaily 提供免費、輕量且注重隱私的線上計算機與工具，涵蓋金融、生產力與教育領域。</p></div>
         <div><h4 class="footer-heading">熱門工具</h4><ul class="footer-links"><li><a href="age-calculator.html">年齡計算機</a></li><li><a href="bmi-calculator.html">BMI 追蹤</a></li><li><a href="loan-calculator.html">貸款 EMI 計算機</a></li><li><a href="password-generator.html">密碼產生器</a></li><li><a href="word-counter.html">字數統計</a></li></ul></div>
         <div><h4 class="footer-heading">工具集</h4><ul class="footer-links"><li><a href="percentage-calculator.html">百分比計算機</a></li><li><a href="discount-calculator.html">折扣計算機</a></li><li><a href="unit-converter.html">單位換算器</a></li><li><a href="date-calculator.html">日期差距</a></li><li><a href="case-converter.html">文字大小寫轉換器</a></li></ul></div>
         <div><h4 class="footer-heading">法律與資訊</h4><ul class="footer-links"><li><a href="../about.html">關於我們</a></li><li><a href="../contact.html">聯絡我們</a></li><li><a href="../privacy-policy.html">隱私權政策</a></li><li><a href="../terms.html">服務條款</a></li></ul></div>
       </div>
-      <div class="footer-bottom"><p>© 2026 OmniTools。版權所有。免費線上工具，人人可用。</p><div class="footer-lang-select">
+      <div class="footer-bottom"><p>© 2026 AllToolsDaily。版權所有。免費線上工具，人人可用。</p><div class="footer-lang-select">
           <span>語言：</span>
           <a href="../index.html">English</a> |
           <a href="../es/index.html">Español</a> |
@@ -301,7 +301,7 @@
   window.formatJSON = function() { var r = processJSON(inp.value, 'format'); if (!r.ok) { showError(r.error); return; } hideError(); showResult(r, "有效的 JSON，已格式化"); };
   window.minifyJSON = function() { var r = processJSON(inp.value, 'minify'); if (!r.ok) { showError(r.error); return; } hideError(); showResult(r, "有效的 JSON，已壓縮"); };
   window.validateJSON = function() { var r = processJSON(inp.value, 'format'); if (!r.ok) { showError(r.error); return; } hideError(); showResult(r, "有效的 JSON"); };
-  window.loadSampleJSON = function() { inp.value = '{\n  "name": "OmniTools",\n  "free": true,\n  "tools": ["countdown", "json"],\n  "visitors": 1000\n}'; hideError(); };
+  window.loadSampleJSON = function() { inp.value = '{\n  "name": "AllToolsDaily",\n  "free": true,\n  "tools": ["countdown", "json"],\n  "visitors": 1000\n}'; hideError(); };
   window.resetJSON = function() { inp.value = ''; if (out) out.value = ''; hideError(); if (res) { res.classList.remove('active'); res.style.display = 'none'; } };
   window.copyJSON = function() { if (out && out.value && navigator.clipboard) navigator.clipboard.writeText(out.value); };
   window.OmniTool = { processJSON: processJSON };
