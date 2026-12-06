@@ -2,14 +2,14 @@
    Canonicals/hreflang/sitemap are static HTML, so a future domain move is NOT done here in JS:
    it is one documented find/replace — see URL-MIGRATION.md. */
 const SITE_CONFIG = {
-  siteName: 'OmniTools',
+  siteName: 'AllToolsDaily',
   baseUrl: 'https://alltoolsdaily.com/',
   basePath: '/allinone/',
   contactEmail: null, // deferred until owner buys a domain — contact form edit waits for that milestone
 };
 
 /**
- * OmniTools - Core Shared Script
+ * AllToolsDaily - Core Shared Script
  * Lightweight, Vanilla JavaScript, Zero Dependencies
  */
 
