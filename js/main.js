@@ -3,7 +3,7 @@
    it is one documented find/replace — see URL-MIGRATION.md. */
 const SITE_CONFIG = {
   siteName: 'OmniTools',
-  baseUrl: 'https://janhazirr7.github.io/allinone/',
+  baseUrl: 'https://alltoolsdaily.com/',
   basePath: '/allinone/',
   contactEmail: null, // deferred until owner buys a domain — contact form edit waits for that milestone
 };
