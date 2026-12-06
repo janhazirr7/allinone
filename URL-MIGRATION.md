@@ -1,4 +1,4 @@
-# URL Migration — Switching OmniTools to a Custom Domain
+# URL Migration — Switching AllToolsDaily to a Custom Domain
 
 Current base URL (no custom domain yet): `https://alltoolsdaily.com`
 Live site: GitHub Pages, repo `janhazirr7/allinone`.
