@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>시간 기간 계산기 - 두 시간 사이의 시간, 더하기 또는 빼기 | OmniTools</title>
+<title>시간 기간 계산기 - 두 시간 사이의 시간, 더하기 또는 빼기 | AllToolsDaily</title>
 <meta name="description" content="밤을 넘기는 경우를 포함해 두 시간 사이의 기간을 계산하고, 어떤 시간에도 시간과 분을 더하거나 빼세요.">
 <meta name="keywords" content="시간 기간 계산기, 두 시간 사이의 시간, 시간에 시간 더하기, 시간 빼기, 밤 근무">
-<meta name="author" content="OmniTools">
+<meta name="author" content="AllToolsDaily">
 <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://alltoolsdaily.com/ko/time-duration-calculator.html">
   <link rel="alternate" hreflang="en" href="https://alltoolsdaily.com/time-duration-calculator.html">
@@ -75,18 +75,18 @@
 <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://alltoolsdaily.com/ko/time-duration-calculator.html">
-<meta property="og:title" content="시간 기간 계산기 | OmniTools">
+<meta property="og:title" content="시간 기간 계산기 | AllToolsDaily">
 <meta property="og:description" content="밤을 넘기는 경우를 포함해 두 시간 사이의 기간을 계산하고, 어떤 시간에도 시간과 분을 더하거나 빼세요.">
 <meta property="og:image" content="https://alltoolsdaily.com/og-time-duration-calculator.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="시간 기간 계산기 | OmniTools">
+<meta name="twitter:title" content="시간 기간 계산기 | AllToolsDaily">
 <meta name="twitter:description" content="밤을 넘기는 경우를 포함해 두 시간 사이의 기간을 계산하고, 어떤 시간에도 시간과 분을 더하거나 빼세요.">
 <link rel="stylesheet" href="../style.css">
 <script type="application/ld+json">
   {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "OmniTools 시간 기간 계산기",
+  "name": "AllToolsDaily 시간 기간 계산기",
   "url": "https://alltoolsdaily.com/ko/time-duration-calculator.html",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "All",
@@ -169,7 +169,7 @@
       "name": "내 데이터가 어딘가에 저장되나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "아니요. 이 계산기는 전적으로 브라우저에서 실행됩니다. 시간이 서버로 전송되거나 OmniTools에 저장되지 않습니다."
+        "text": "아니요. 이 계산기는 전적으로 브라우저에서 실행됩니다. 시간이 서버로 전송되거나 AllToolsDaily에 저장되지 않습니다."
       }
     }
   ],
@@ -205,7 +205,7 @@
 </head>
 <body>
 <header class="site-header"><div class="container header-inner">
-<a href="index.html" class="brand-logo" aria-label="OmniTools 홈"><div class="brand-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg></div><span class="brand-name">Omni<span>Tools</span></span></a>
+<a href="index.html" class="brand-logo" aria-label="AllToolsDaily 홈"><div class="brand-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg></div><span class="brand-name">Omni<span>Tools</span></span></a>
 <nav aria-label="주 탐색 메뉴"><ul class="nav-links"><li><a href="index.html">모든 도구</a></li><li><a href="age-calculator.html">나이 계산</a></li><li><a href="bmi-calculator.html">BMI 추적기</a></li><li><a href="loan-calculator.html">대출 EMI</a></li><li><a href="../about.html">소개</a></li></ul></nav>
 <div class="nav-actions"><select id="langSelect" aria-label="언어 선택" onchange="window.location.href=this.value">
           <option value="../time-duration-calculator.html">English</option>
@@ -272,15 +272,15 @@
 <section class="content-section"><h2 class="content-heading">계산이 동작하는 방식</h2><p class="content-paragraph">모든 시간은 먼저 자정 이후 경과 분으로 변환됩니다. 자정 자체는 0분, 09:00은 540분, 23:30은 1,410분입니다. 기간은 종료 값에서 시작 값을 뺀 값입니다. 그 차이가 음수이면 1,440분, 즉 하루 전체를 더하는데, 이는 종료 시간을 다음 날로 옮기는 것과 같습니다. 두 시간이 동일하면 그 사이에 지난 시간이 없으므로 기간은 0입니다. 이는 의도적인 선택입니다. 09:00부터 09:00까지의 기간은 하루 전체가 아니라 기간 없음으로 처리합니다. 하루 전체를 명확히 하려면 시간뿐만 아니라 날짜도 필요하기 때문입니다.</p><div class="formula-box"><div class="formula-expression">기간 = 종료 분 − 시작 분(음수이면 1440을 더함)</div><div class="formula-expression">이동된 시간 = (기준 분 ± 시간 × 60 ± 분)을 0~1439 범위로 넘어가게 처리</div><div class="formula-explanation">예시: 09:00부터 17:30까지 = 1050 − 540 = 510분 = 8시간 30분. 22:00부터 06:00까지 = 360 − 1320 = −960에 1440을 더해 480분 = 8시간, 밤을 넘김. 23:30에 2시간을 더하면 1410 + 120 = 1530에서 1440을 빼 90분 = 01:30.</div></div><p class="content-paragraph">더하기와 빼기는 자정 이후 경과 분이라는 같은 아이디어를 사용하며, 양방향으로 자릿수가 넘어갑니다. 01:00에서 2시간을 빼면 전날 23:00이 되며, 날짜 없이 시계 시간으로만 표시됩니다. 이 계산기는 시계 시간만 다루므로 날짜, 시간대, 서머타임 변경을 알 수 없습니다. 봄이나 가을의 시계 변경을 가로지르는 기간은 실제 경과 시간에서 1시간 차이가 나며, 시간대를 가로지르는 여행은 단순한 뺄셈이 아니라 양쪽 끝의 현지 시간이 필요합니다.</p></section>
 <section class="content-section"><h2 class="content-heading">같은 날, 밤을 넘기는 경우, 예외 상황</h2><p class="content-paragraph">가장 흔한 혼란은 시작 시간보다 이른 종료 시간이 실수인지 밤을 넘기는 기간인지 여부입니다. 이 계산기는 항상 밤을 넘기는 경우로 처리하는데, 이는 근무, 비행, 행사가 보통 설명되는 방식과 일치합니다. 실제로 입력 실수를 했고 같은 날의 기간을 뜻했다면, 결과의 '밤을 넘김' 표시가 단서가 됩니다. 결과를 확인하고, '밤을 넘김'이라고 나오는데 예상하지 못했다면 시간을 바꾸거나 수정하세요. 또 다른 예외 상황은 시간이 같은 경우로, 0이 됩니다. 하루 전체인 24시간을 뜻했다면 시간 전용이 아니라 날짜 기반 계산기가 필요합니다. 시계 시간만으로는 0시간과 24시간을 구분할 수 없기 때문입니다.</p><div class="data-table-wrap"><table class="data-table"><thead><tr><th>시작</th><th>종료</th><th>기간</th><th>밤을 넘기나요?</th></tr></thead><tbody><tr><td>09:00</td><td>17:30</td><td>8시간 30분</td><td>아니요</td></tr><tr><td>22:00</td><td>06:00</td><td>8시간</td><td>예</td></tr><tr><td>23:30</td><td>01:30</td><td>2시간</td><td>예</td></tr><tr><td>09:00</td><td>09:00</td><td>0시간</td><td>아니요</td></tr></tbody></table></div><p class="content-paragraph">더하기/빼기 섹션의 분은 0에서 59까지로 제한되며, 이는 시계에서처럼 초과된 분을 시간으로 올림하도록 강제합니다. 시간은 최대 1,000까지 입력할 수 있어, 며칠 분량의 시간을 더해도 합계가 24시간 시계를 넘어가므로 여전히 유효한 시계 시간이 됩니다. 그 넘어감은 몇 시가 될지를 묻는 데는 맞지만, 어느 날짜가 될지는 알려주지 않습니다. 월요일 10:00에 50시간을 더하면 수요일 12:00이 되며, 여기서는 12:00 부분만 표시됩니다.</p></section>
 <section class="content-section"><h2 class="content-heading">실용적인 용도</h2><p class="content-paragraph">교대 근무자는 이런 계산으로 유급 시간을 확인합니다. 특히 근무가 자정을 넘기면 단순한 뺄셈으로는 실패하기 때문입니다. 프리랜서와 컨설턴트는 총 분을 이용해 작업 시간을 청구 가능한 수치로 바꿉니다. 대부분의 청구서는 시급에 십진수 시간을 곱하기 때문입니다. 여행자는 더하기/빼기 섹션으로 도착 시간, 경유 시간, 착륙했을 때 집에서는 몇 시인지 계산합니다. 학생과 행사 주최자는 하루를 블록으로 나누는 데 사용합니다. 예를 들어 강연, 휴식, 점심 일정이 시작 시간과 종료 시간 사이에 초과 없이 실제로 들어가는지 확인합니다.</p><div class="example-cards-grid"><div class="example-card"><h4 class="example-card-title">1. 급여 계산 전에 근무 시간 확인하기</h4><p class="example-card-body">근무 시작과 종료를 입력하고 밤샘 여부를 확인한 뒤, 총 분을 이용해 십진수 시간으로 변환하세요. 시급을 곱하기 전에 분을 60으로 나누세요.</p></div><div class="example-card"><h4 class="example-card-title">2. 여행을 거꾸로 계획하기</h4><p class="example-card-body">언제 출발해야 할지 알려면, 추측해서 늦게 도착하는 대신 빼기 옵션으로 필요한 도착 시간에서 이동 시간을 빼세요.</p></div><div class="example-card"><h4 class="example-card-title">3. 행사 일정을 정직하게 유지하기</h4><p class="example-card-body">각 세션의 길이를 시작 시간에 차례대로 더하세요. 마지막으로 이동된 시간이 장소 예약 종료 시간보다 늦다면 일정의 어딘가를 조정해야 합니다.</p></div></div><p class="content-paragraph">이 계산기는 시계 시간만으로 동작하며 날짜, 시간대, 서머타임 규칙을 사용하지 않습니다. 여러 날에 걸친 여행, 계약 마감일, 시계 변경을 가로지르는 급여 기간처럼 날짜가 중요한 경우에는 날짜 및 시간 계산기를 사용하고 결과를 현지 달력과 대조하세요. 그러나 일상적인 당일 및 밤을 넘기는 시계 계산에는 여기서 사용하는 자정 이후 경과 분 방식이 정확합니다.</p></section>
-<section class="content-section"><h2 class="content-heading">자주 묻는 질문(FAQ)</h2><div class="faq-list"><details class="faq-item" open="None"><summary class="faq-question">종료 시간이 시작 시간보다 이르면 어떻게 되는가?</summary><div class="faq-answer">계산기는 이를 밤을 넘기는 경우로 처리합니다. 즉, 종료 시간이 다음 날에 속한다는 뜻입니다. 예를 들어 22:00부터 06:00까지는 8시간이며, 결과에 '밤을 넘김'이라고 표시되어 바로 알아볼 수 있습니다.</div></details><details class="faq-item"><summary class="faq-question">두 시간이 같으면 어떻게 되는가?</summary><div class="faq-answer">기간은 0입니다. 동일한 시계 시간 사이에는 지난 시간이 없기 때문입니다. 하루 전체인 24시간은 시계 시간만으로는 표시할 수 없습니다. 시간뿐만 아니라 날짜도 필요하기 때문입니다.</div></details><details class="faq-item"><summary class="faq-question">자정을 넘는 시간에 시간을 더하려면 어떻게 하나요?</summary><div class="faq-answer">기준 시간을 입력하고, 더하기를 선택한 뒤 시간과 분을 입력하세요. 결과는 24시간 시계를 넘어가므로, 23:30에 2시간을 더하면 01:30이 됩니다.</div></details><details class="faq-item"><summary class="faq-question">이 계산기가 시간대나 서머타임을 처리하나요?</summary><div class="faq-answer">아니요. 시계 시간만으로 동작하므로 시간대나 시계 변경을 조정하지 않습니다. 서머타임 변경을 가로지르는 기간은 실제 경과 시간에서 1시간 차이가 납니다.</div></details><details class="faq-item"><summary class="faq-question">내 데이터가 어딘가에 저장되나요?</summary><div class="faq-answer">아니요. 이 계산기는 전적으로 브라우저에서 실행됩니다. 시간이 서버로 전송되거나 OmniTools에 저장되지 않습니다.</div></details></div></section>
+<section class="content-section"><h2 class="content-heading">자주 묻는 질문(FAQ)</h2><div class="faq-list"><details class="faq-item" open="None"><summary class="faq-question">종료 시간이 시작 시간보다 이르면 어떻게 되는가?</summary><div class="faq-answer">계산기는 이를 밤을 넘기는 경우로 처리합니다. 즉, 종료 시간이 다음 날에 속한다는 뜻입니다. 예를 들어 22:00부터 06:00까지는 8시간이며, 결과에 '밤을 넘김'이라고 표시되어 바로 알아볼 수 있습니다.</div></details><details class="faq-item"><summary class="faq-question">두 시간이 같으면 어떻게 되는가?</summary><div class="faq-answer">기간은 0입니다. 동일한 시계 시간 사이에는 지난 시간이 없기 때문입니다. 하루 전체인 24시간은 시계 시간만으로는 표시할 수 없습니다. 시간뿐만 아니라 날짜도 필요하기 때문입니다.</div></details><details class="faq-item"><summary class="faq-question">자정을 넘는 시간에 시간을 더하려면 어떻게 하나요?</summary><div class="faq-answer">기준 시간을 입력하고, 더하기를 선택한 뒤 시간과 분을 입력하세요. 결과는 24시간 시계를 넘어가므로, 23:30에 2시간을 더하면 01:30이 됩니다.</div></details><details class="faq-item"><summary class="faq-question">이 계산기가 시간대나 서머타임을 처리하나요?</summary><div class="faq-answer">아니요. 시계 시간만으로 동작하므로 시간대나 시계 변경을 조정하지 않습니다. 서머타임 변경을 가로지르는 기간은 실제 경과 시간에서 1시간 차이가 납니다.</div></details><details class="faq-item"><summary class="faq-question">내 데이터가 어딘가에 저장되나요?</summary><div class="faq-answer">아니요. 이 계산기는 전적으로 브라우저에서 실행됩니다. 시간이 서버로 전송되거나 AllToolsDaily에 저장되지 않습니다.</div></details></div></section>
 </article>
 </main>
 <footer class="site-footer"><div class="container"><div class="footer-grid">
-<div class="footer-brand-col"><a href="index.html" class="brand-logo" style="color: #ffffff;"><div class="brand-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg></div><span class="brand-name">Omni<span style="color: #60a5fa;">Tools</span></span></a><p>OmniTools는 금융, 생산성, 교육을 위한 무료이며 가볍고 개인정보 보호에 중점을 둔 온라인 계산기와 유틸리티를 제공합니다.</p></div>
+<div class="footer-brand-col"><a href="index.html" class="brand-logo" style="color: #ffffff;"><div class="brand-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg></div><span class="brand-name">Omni<span style="color: #60a5fa;">Tools</span></span></a><p>AllToolsDaily는 금융, 생산성, 교육을 위한 무료이며 가볍고 개인정보 보호에 중점을 둔 온라인 계산기와 유틸리티를 제공합니다.</p></div>
 <div><h4 class="footer-heading">인기 도구</h4><ul class="footer-links"><li><a href="age-calculator.html">나이 계산기</a></li><li><a href="bmi-calculator.html">BMI 추적기</a></li><li><a href="loan-calculator.html">대출 EMI 계산기</a></li><li><a href="password-generator.html">비밀번호 생성기</a></li><li><a href="word-counter.html">단어 카운터</a></li></ul></div>
 <div><h4 class="footer-heading">유틸리티</h4><ul class="footer-links"><li><a href="percentage-calculator.html">백분율 계산기</a></li><li><a href="discount-calculator.html">할인 계산기</a></li><li><a href="unit-converter.html">단위 변환기</a></li><li><a href="date-calculator.html">날짜 차이</a></li><li><a href="case-converter.html">텍스트 대소문자 변환기</a></li></ul></div>
 <div><h4 class="footer-heading">법률 및 정보</h4><ul class="footer-links"><li><a href="../about.html">회사 소개</a></li><li><a href="../contact.html">문의하기</a></li><li><a href="../privacy-policy.html">개인정보 처리방침</a></li><li><a href="../terms.html">서비스 약관</a></li></ul></div></div>
-<div class="footer-bottom"><p>© 2026 OmniTools. 모든 권리 보유. 모두를 위한 무료 온라인 유틸리티.</p><div class="footer-lang-select">
+<div class="footer-bottom"><p>© 2026 AllToolsDaily. 모든 권리 보유. 모두를 위한 무료 온라인 유틸리티.</p><div class="footer-lang-select">
           <span>언어:</span>
           <a href="../index.html">English</a> | <a href="../es/index.html">Español</a> | <a href="../de/index.html">Deutsch</a> | <a href="../fr/index.html">Français</a> | <a href="../pt/index.html">Português</a> | <a href="../it/index.html">Italiano</a> | <a href="../ru/index.html">Русский</a> | <a href="../nl/index.html">Nederlands</a> | <a href="../pl/index.html">Polski</a> | <a href="../sv/index.html">Svenska</a> | <a href="../no/index.html">Norsk</a> | <a href="../da/index.html">Dansk</a> | <a href="../fi/index.html">Suomi</a> | <a href="../id/index.html">Bahasa Indonesia</a> | <a href="../tr/index.html">Türkçe</a> | <a href="../vi/index.html">Tiếng Việt</a> | <a href="../th/index.html">ไทย</a> | <a href="../ms/index.html">Bahasa Melayu</a> | <a href="../tl/index.html">Filipino</a> | <a href="../hi/index.html">हिन्दी</a> | <a href="../ur/index.html">اردو</a> | <a href="../ar/index.html">العربية</a> | <a href="../fa/index.html">فارسی</a> | <a href="../he/index.html">עברית</a> | <a href="../ja/index.html">日本語</a> | <a href="index.html" style="color: #60a5fa;">한국어</a> | <a href="../zh/index.html">简体中文</a> | <a href="../zh-TW/index.html">繁體中文</a> | <a href="../el/index.html">Ελληνικά</a> | <a href="../cs/index.html">Čeština</a>
         </div></div></div></footer>
