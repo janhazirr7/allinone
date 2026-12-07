@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIプロンプト生成ツール - ChatGPT・画像・コード向けのより良いプロンプトを作成 | AllToolsDaily</title>
+  <meta name="description" content="無料のAIプロンプト生成ツール：ChatGPT、画像ツール、コード、SNS、物語、マーケティング向けの詳細でそのまま使えるプロンプトを作成。テンプレート方式で100%無料・プライベート、登録不要。">
+  <meta name="keywords" content="ai prompt generator, chatgpt prompt generator, prompt maker, image prompt generator, midjourney prompt, code prompt generator, free prompt tool">
+  <meta name="author" content="AllToolsDaily">
+  <meta name="robots" content="index, follow">
+
+  <!-- Canonical and Multilingual SEO hreflang -->
+  <link rel="canonical" href="https://alltoolsdaily.com/ja/prompt-generator.html">
+  <link rel="alternate" hreflang="en" href="https://alltoolsdaily.com/prompt-generator.html">
+  <link rel="alternate" hreflang="es" href="https://alltoolsdaily.com/es/generador-de-prompts.html">
+  <link rel="alternate" hreflang="de" href="https://alltoolsdaily.com/de/prompt-generator.html">
+  <link rel="alternate" hreflang="fr" href="https://alltoolsdaily.com/fr/prompt-generator.html">
+  <link rel="alternate" hreflang="pt" href="https://alltoolsdaily.com/pt/prompt-generator.html">
+  <link rel="alternate" hreflang="it" href="https://alltoolsdaily.com/it/prompt-generator.html">
+  <link rel="alternate" hreflang="ru" href="https://alltoolsdaily.com/ru/prompt-generator.html">
+  <link rel="alternate" hreflang="nl" href="https://alltoolsdaily.com/nl/prompt-generator.html">
+  <link rel="alternate" hreflang="pl" href="https://alltoolsdaily.com/pl/prompt-generator.html">
+  <link rel="alternate" hreflang="sv" href="https://alltoolsdaily.com/sv/prompt-generator.html">
+  <link rel="alternate" hreflang="no" href="https://alltoolsdaily.com/no/prompt-generator.html">
+  <link rel="alternate" hreflang="da" href="https://alltoolsdaily.com/da/prompt-generator.html">
+  <link rel="alternate" hreflang="fi" href="https://alltoolsdaily.com/fi/prompt-generator.html">
+  <link rel="alternate" hreflang="id" href="https://alltoolsdaily.com/id/prompt-generator.html">
+  <link rel="alternate" hreflang="tr" href="https://alltoolsdaily.com/tr/prompt-generator.html">
+  <link rel="alternate" hreflang="vi" href="https://alltoolsdaily.com/vi/prompt-generator.html">
+  <link rel="alternate" hreflang="th" href="https://alltoolsdaily.com/th/prompt-generator.html">
+  <link rel="alternate" hreflang="ms" href="https://alltoolsdaily.com/ms/prompt-generator.html">
+  <link rel="alternate" hreflang="tl" href="https://alltoolsdaily.com/tl/prompt-generator.html">
+  <link rel="alternate" hreflang="hi" href="https://alltoolsdaily.com/hi/prompt-generator.html">
+  <link rel="alternate" hreflang="ur" href="https://alltoolsdaily.com/ur/prompt-generator.html">
+  <link rel="alternate" hreflang="ar" href="https://alltoolsdaily.com/ar/prompt-generator.html">
+  <link rel="alternate" hreflang="fa" href="https://alltoolsdaily.com/fa/prompt-generator.html">
+  <link rel="alternate" hreflang="he" href="https://alltoolsdaily.com/he/prompt-generator.html">
+  <link rel="alternate" hreflang="ja" href="https://alltoolsdaily.com/ja/prompt-generator.html">
+  <link rel="alternate" hreflang="ko" href="https://alltoolsdaily.com/ko/prompt-generator.html">
+  <link rel="alternate" hreflang="zh" href="https://alltoolsdaily.com/zh/prompt-generator.html">
+  <link rel="alternate" hreflang="zh-TW" href="https://alltoolsdaily.com/zh-TW/prompt-generator.html">
+  <link rel="alternate" hreflang="el" href="https://alltoolsdaily.com/el/prompt-generator.html">
+  <link rel="alternate" hreflang="cs" href="https://alltoolsdaily.com/cs/prompt-generator.html">
+  <link rel="alternate" hreflang="x-default" href="https://alltoolsdaily.com/prompt-generator.html">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alltoolsdaily.com/ja/prompt-generator.html">
+  <meta property="og:title" content="AIプロンプト生成ツール - ChatGPT・画像・コード向けのより良いプロンプト">
+  <meta property="og:description" content="無料テンプレートで、詳細でそのまま使えるAIプロンプトを数秒で作成。ChatGPT、画像ツール、コード、SNS、物語に対応。">
+  <meta property="og:image" content="https://alltoolsdaily.com/og-prompt-generator.png">
+
+  <!-- Twitter Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AIプロンプト生成ツール | AllToolsDaily">
+  <meta name="twitter:description" content="ChatGPT、画像ツール、コード、SNS向けの詳細なAIプロンプトを作成 — 無料テンプレート、登録不要、完全プライベート。">
+  <meta name="twitter:image" content="https://alltoolsdaily.com/og-prompt-generator.png">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="../style.css">
+
+  <!-- Structured Data JSON-LD (WebApplication & FAQPage) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "AllToolsDaily AIプロンプト生成ツール",
+  "url": "https://alltoolsdaily.com/ja/prompt-generator.html",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "browserRequirements": "Requires JavaScript. Requires HTML5.",
+  "description": "無料の内蔵テンプレートを使って、ChatGPT、画像生成ツール、コードアシスタント、SNS、物語、マーケティング向けの詳細でそのまま使えるプロンプトを作成できます。すべてブラウザ上で動作します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://alltoolsdaily.com/ja/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "テキスト・文章",
+      "item": "https://alltoolsdaily.com/#text"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "AIプロンプト生成ツール",
+      "item": "https://alltoolsdaily.com/ja/prompt-generator.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "このプロンプト生成ツールはAIを使っていますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。プロンプトは内蔵テンプレートからお使いのデバイス上で組み立てられます。AIサービスは呼び出されず、アカウントも不要で、入力した内容がサーバーに送られることもありません。だからこそ、このツールは完全に無料で、利用制限もありません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "良いAIプロンプトとは何ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "良いプロンプトは明確なタスクを示し、背景情報を与え、口調を決め、結果がどうあるべきかを伝えます。たとえば「犬について書いて」と書く代わりに、「獣医師として振る舞ってください。初めて犬を飼う人のために、子犬への餌やりについて、給餌スケジュールと避けるべき食べ物を含めた詳細で親しみやすいガイドを書いてください」と書きます。プロンプトが具体的であるほど、答えも良くなります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "生成されたプロンプトはChatGPT、Midjourney、その他のAIツールで使えますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。コピーボタンでプロンプトをコピーし、ChatGPT、Claude、Gemini、Midjourney、DALL-Eなど、どのAIツールにも貼り付けることができます。テキストのプロンプトはチャットボット、画像のプロンプトは画像生成ツール、コードのプロンプトはコーディングアシスタントに最適です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "私のトピックは保存されたり、どこかに送信されたりしますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。AllToolsDailyは完全にブラウザ上で動作します。トピックや追加の詳細は、プロンプトを作るためにあなた自身のデバイス上でのみ使われ、アップロードも保存もサーバーへの送信もされません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "AIプロンプト生成ツールは本当に無料ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい、100%無料で、登録不要、制限なし、隠れた費用もありません。プロンプトは有料のAIサービスを呼び出すのではなく、お使いのデバイス上のテンプレートから作られるので、課金するものが何もないのです。"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="AllToolsDailyホーム">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+        </div>
+        <span class="brand-name">All<span>Tools</span>Daily</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav aria-label="メインナビゲーション">
+        <ul class="nav-links">
+          <li><a href="index.html">すべてのツール</a></li>
+          <li><a href="age-calculator.html">年齢計算</a></li>
+          <li><a href="bmi-calculator.html">BMIトラッカー</a></li>
+          <li><a href="word-counter.html">文字数カウンター</a></li>
+          <li><a href="../about.html">概要</a></li>
+        </ul>
+      </nav>
+
+      <!-- Language Switcher & Mobile Toggle -->
+      <div class="nav-actions">
+        <select id="langSelect" aria-label="言語を選択" onchange="window.location.href=this.value">
+          <option value="../prompt-generator.html">English</option>
+          <option value="../es/generador-de-prompts.html">Español</option>
+          <option value="../de/prompt-generator.html">Deutsch</option>
+          <option value="../fr/prompt-generator.html">Français</option>
+          <option value="../pt/prompt-generator.html">Português</option>
+          <option value="../it/prompt-generator.html">Italiano</option>
+          <option value="../ru/prompt-generator.html">Русский</option>
+          <option value="../nl/prompt-generator.html">Nederlands</option>
+          <option value="../pl/prompt-generator.html">Polski</option>
+          <option value="../sv/prompt-generator.html">Svenska</option>
+          <option value="../no/prompt-generator.html">Norsk</option>
+          <option value="../da/prompt-generator.html">Dansk</option>
+          <option value="../fi/prompt-generator.html">Suomi</option>
+          <option value="../id/prompt-generator.html">Bahasa Indonesia</option>
+          <option value="../tr/prompt-generator.html">Türkçe</option>
+          <option value="../vi/prompt-generator.html">Tiếng Việt</option>
+          <option value="../th/prompt-generator.html">ไทย</option>
+          <option value="../ms/prompt-generator.html">Bahasa Melayu</option>
+          <option value="../tl/prompt-generator.html">Filipino</option>
+          <option value="../hi/prompt-generator.html">हिन्दी</option>
+          <option value="../ur/prompt-generator.html">اردو</option>
+          <option value="../ar/prompt-generator.html">العربية</option>
+          <option value="../fa/prompt-generator.html">فارسی</option>
+          <option value="../he/prompt-generator.html">עברית</option>
+          <option value="prompt-generator.html" selected>日本語</option>
+          <option value="../ko/prompt-generator.html">한국어</option>
+          <option value="../zh/prompt-generator.html">简体中文</option>
+          <option value="../zh-TW/prompt-generator.html">繁體中文</option>
+          <option value="../el/prompt-generator.html">Ελληνικά</option>
+          <option value="../cs/prompt-generator.html">Čeština</option>
+        </select>
+        <button class="mobile-nav-toggle" aria-label="ナビゲーションメニューを切り替え" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Breadcrumbs -->
+    <div class="page-top-nav">
+      <div class="container">
+        <ul class="breadcrumbs">
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="index.html#text">テキスト・文章</a></li>
+          <li aria-current="page">AIプロンプト生成ツール</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Tool Title Section -->
+    <section class="tool-header-section">
+      <div class="container">
+        <h1 class="tool-header-title">AIプロンプト生成ツール</h1>
+        <p class="tool-header-desc">
+          ChatGPT、画像ツール、コードアシスタント、SNS、物語、マーケティング向けの詳細でそのまま使えるプロンプトを作成 — 種類を選び、トピックを説明し、洗練されたプロンプトを数秒でコピーできます。無料テンプレート、登録不要、すべてあなたのデバイス上で動作します。
+        </p>
+      </div>
+    </section>
+
+    <!-- Top Banner Ad Placeholder -->
+    <div class="container">
+      <div class="ad-slot ad-leaderboard" aria-label="リーダーボード広告">
+        <span class="ad-slot-placeholder-text">レスポンシブ リーダーボード広告 (728x90)</span>
+      </div>
+    </div>
+
+    <!-- Main Widget & Sidebar Layout -->
+    <section class="container tool-layout-container">
+
+      <!-- Primary Tool Widget Column -->
+      <div>
+        <div class="tool-card-widget">
+
+          <div class="widget-form-grid">
+            <!-- プロンプトの種類 -->
+            <div class="form-group">
+              <label for="promptType" class="form-label">
+                <span>プロンプトの種類</span>
+                <span class="label-hint">AIに何をさせたいですか？</span>
+              </label>
+              <select id="promptType" class="form-input">
+                <option value="text">テキスト / ChatGPT</option>
+                <option value="image">画像（Midjourney / DALL-E風）</option>
+                <option value="code">コード</option>
+                <option value="social">SNS投稿</option>
+                <option value="story">物語 / 創作</option>
+                <option value="business">ビジネス / マーケティング</option>
+              </select>
+              <span class="form-help">必要なプロンプトの種類を選んでから、下にトピックを書いてください。</span>
+            </div>
+
+            <!-- Topic -->
+            <div class="form-group">
+              <label for="promptTopic" class="form-label">
+                <span>トピック・キーワード</span>
+                <span class="label-hint">具体的に書くほど良い結果になります</span>
+              </label>
+              <input type="text" id="promptTopic" class="form-input" placeholder="例：ギリシャの旅行ガイド、コーヒーショップのロゴ、売上データを並べ替えるPython関数…">
+              <span class="form-help">プロンプトの主題を数語、または一文で書いてください。</span>
+            </div>
+
+            <!-- Extra Details -->
+            <div class="form-group">
+              <label for="promptExtra" class="form-label">
+                <span>追加の詳細（任意）</span>
+                <span class="label-hint">対象者、スタイル、言語、長さ…</span>
+              </label>
+              <textarea id="promptExtra" class="form-input" rows="3" placeholder="例：初めて訪れる人向け、温かい口調で、200語以内…" style="resize: vertical; line-height: 1.6;"></textarea>
+              <span class="form-help">AIが知っておくべきその他のこと — 対象者、形式、必ず含めるポイント。</span>
+            </div>
+
+            <!-- Tone and 詳細レベル -->
+            <div class="form-group">
+              <label for="promptTone" class="form-label">
+                <span>口調</span>
+                <span class="label-hint">結果はどんな印象にしますか？</span>
+              </label>
+              <select id="promptTone" class="form-input">
+                <option value="professional">プロフェッショナル</option>
+                <option value="friendly">フレンドリー</option>
+                <option value="funny">ユーモアのある</option>
+                <option value="formal">フォーマル</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="promptDetail" class="form-label">
+                <span>詳細レベル</span>
+                <span class="label-hint">プロンプトにどれくらい詳しく求めさせますか？</span>
+              </label>
+              <select id="promptDetail" class="form-input">
+                <option value="short">短い</option>
+                <option value="detailed" selected>詳しい</option>
+                <option value="very">とても詳しい</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Error Alert Banner -->
+          <div id="promptErrorBox" style="display: none; background: var(--danger-light); color: var(--danger); padding: 0.85rem 1.25rem; border-radius: var(--radius-md); border-left: 4px solid var(--danger); margin: 1rem 0 1.5rem; font-size: 0.875rem; font-weight: 500;">
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="widget-actions">
+            <button type="button" id="generatePromptBtn" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+              プロンプトを生成
+            </button>
+            <button type="button" id="copyPromptBtn" class="btn btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              プロンプトをコピー
+            </button>
+            <button type="button" id="clearPromptBtn" class="btn btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+              </svg>
+              クリア
+            </button>
+          </div>
+
+          <!-- Generated Prompt Result Box -->
+          <div id="promptResultsBox" class="results-box active" style="display: block;">
+            <div class="results-header">
+              <span class="results-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                あなたのプロンプト
+              </span>
+              <button type="button" id="copyResultBtn" class="btn btn-outline btn-sm" title="生成されたプロンプトをコピー">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                コピー
+              </button>
+            </div>
+
+            <div class="form-group" style="margin-top: 1rem;">
+              <textarea id="promptOutput" class="form-input" rows="7" readonly placeholder="生成されたプロンプトはここに表示されます。種類を選び、トピックを書いて「プロンプトを生成」を押してください。" style="resize: vertical; line-height: 1.6;"></textarea>
+            </div>
+
+            <p style="font-size: 0.8125rem; color: var(--text-muted); text-align: center; margin-top: 0.5rem;"><span id="promptWordCount">0 語</span> · お使いのデバイス上のテンプレートから作成 — AIサービスは使わず、何も送信されません。</p>
+
+          </div>
+        </div>
+
+        <!-- すぐに使えるプロンプト例 -->
+        <div class="tool-card-widget" style="margin-top: 1.5rem;">
+          <h2 style="font-size: 1.125rem; font-weight: 700; margin-bottom: 0.5rem;">すぐに使えるプロンプト例</h2>
+          <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 1rem;">例をクリックすると、上のジェネレーターに読み込まれます。そのままコピーするか、トピックを変えて自分だけのバージョンを生成してください。</p>
+          <div class="example-cards-grid" id="examplePromptsGrid">
+            <div class="example-card">
+              <h4 class="example-card-title">テキスト：旅行ガイド</h4>
+              <p class="example-card-body">経験豊富な旅行ライターとして振る舞ってください。初めて訪れる人向けに、ギリシャの隠れたビーチについての詳細で親しみやすいガイドを書いてください。訪れるのに最適な時期、行き方、持ち物、各ビーチの地元のヒントを1つずつ紹介してください。</p>
+              <button type="button" class="btn btn-outline btn-sm example-use-btn" data-example="text-travel">この例を使う</button>
+            </div>
+            <div class="example-card">
+              <h4 class="example-card-title">画像：漁村</h4>
+              <p class="example-card-body">ギリシャの日の出時の小さな漁村のフォトリアリスティックな画像：白壁の家々、青いドームの教会、穏やかな港に浮かぶ木造の漁船、水面に漂う柔らかな金色の光とほのかな霧。広い構図、暖かい色、シャープなピント、細部まで精密に。</p>
+              <button type="button" class="btn btn-outline btn-sm example-use-btn" data-example="image-village">この例を使う</button>
+            </div>
+            <div class="example-card">
+              <h4 class="example-card-title">コード：売上レポート</h4>
+              <p class="example-card-body">シニアPython開発者として振る舞ってください。売上データのCSVファイルを読み込み、月ごとの合計売上を返す関数を書いてください。明確な変数名を使い、欠損値や空のファイルに対応し、各ステップを説明するコメントを付け、関数の呼び出し方の短い例も含めてください。</p>
+              <button type="button" class="btn btn-outline btn-sm example-use-btn" data-example="code-sales">この例を使う</button>
+            </div>
+            <div class="example-card">
+              <h4 class="example-card-title">SNS：レモンケーキ</h4>
+              <p class="example-card-body">自家製レモンケーキのレシピについて、魅力的なInstagram投稿を書いてください。スクロールする人の目を止めるフックから始め、ケーキを鮮やかで感覚的な言葉で描写し、フォロワーに自分の焼き菓子の写真を共有してもらう呼びかけで締めてください。関連するハッシュタグを5個付けてください。</p>
+              <button type="button" class="btn btn-outline btn-sm example-use-btn" data-example="social-cake">この例を使う</button>
+            </div>
+            <div class="example-card">
+              <h4 class="example-card-title">物語：隠された島</h4>
+              <p class="example-card-body">地図には載っていない不思議な島を発見した若い船乗りの短い冒険物語を書いてください。温かく親しみやすい口調で、島の秘密が明らかになるにつれて緊張感を高め、意外な展開で締めてください。</p>
+              <button type="button" class="btn btn-outline btn-sm example-use-btn" data-example="story-island">この例を使う</button>
+            </div>
+            <div class="example-card">
+              <h4 class="example-card-title">ビジネス：語学アプリ</h4>
+              <p class="example-card-body">マーケティングの専門家として振る舞ってください。忙しい大人向けの新しいオンライン語学学習アプリの説得力のあるランディングページ文案を書いてください。1日10分のレッスンのメリットを強調し、以前挑戦して失敗した人に直接語りかけ、無料の初回レッスンを提供する強い行動喚起で締めてください。</p>
+              <button type="button" class="btn btn-outline btn-sm example-use-btn" data-example="business-app">この例を使う</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar Column: Ad & Quick Links -->
+      <aside>
+        <!-- Sidebar Ad Placeholder -->
+        <div class="ad-slot ad-rectangle" aria-label="サイドバー広告">
+          <span class="ad-slot-placeholder-text">サイドバー広告枠 (300x250)</span>
+        </div>
+
+        <!-- Quick Utilities Widget -->
+        <div style="background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.5rem; margin-top: 1.5rem;">
+          <h3 style="font-size: 1rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">関連する計算機</h3>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.875rem;">
+            <li><a href="word-counter.html" style="display: flex; align-items: center; justify-content: space-between;">単語・文字数カウンター <span>→</span></a></li>
+            <li><a href="case-converter.html" style="display: flex; align-items: center; justify-content: space-between;">文字ケース変換ツール <span>→</span></a></li>
+            <li><a href="lorem-ipsum-generator.html" style="display: flex; align-items: center; justify-content: space-between;">Lorem Ipsum生成ツール <span>→</span></a></li>
+            <li><a href="json-formatter.html" style="display: flex; align-items: center; justify-content: space-between;">JSON整形ツール <span>→</span></a></li>
+          </ul>
+        </div>
+      </aside>
+
+    </section>
+
+    <!-- Mid-Page In-Content Ad Placement -->
+    <div class="container">
+      <div class="ad-slot ad-in-content" aria-label="記事内広告">
+        <span class="ad-slot-placeholder-text">レスポンシブ コンテンツバナー (728x90 / 300x250)</span>
+      </div>
+    </div>
+
+    <!-- Rich Educational Content Guide (500+ Words for AdSense & SEO) -->
+    <article class="container educational-content">
+
+      <!-- Section 1: How to Use -->
+      <section class="content-section">
+        <h2 class="content-heading">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+          AllToolsDaily AIプロンプト生成ツールの使い方
+        </h2>
+        <p class="content-paragraph">
+          あいまいなプロンプトには、あいまいな答えしか返ってきません。「犬について書いて」と、詳細で構成の整ったプロンプトの違いは、ありきたりな段落と、まさに必要だった文章の違いです。このツールがその詳細なプロンプトを作ります。種類を選び、トピックを説明し、口調と詳細レベルを選んで、洗練されたプロンプトをコピーし、どのAIツールにも貼り付けられます。登録も待ち時間も不要で、データがブラウザの外に出ることもありません。
+        </p>
+        <ol class="step-list">
+          <li class="step-item">
+            <div class="step-item-content">
+              <strong>プロンプトの種類を選ぶ</strong>
+              AIに作らせるものを選びます。ChatGPT向けのテキスト、MidjourneyやDALL-E向けの画像説明、コード、SNS投稿、物語、ビジネス・マーケティング用の文案などです。各種類に専用のテンプレートがあるので、プロンプトは適切な種類の結果を求めます。
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-item-content">
+              <strong>トピックを説明する</strong>
+              主題を数語、または一文で書きます。具体的なほど良い結果になります。「ギリシャの旅行ガイド」でも十分ですが、「初めて訪れる人向けのギリシャの隠れたビーチの旅行ガイド」はさらに良い結果になります。
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-item-content">
+              <strong>追加の詳細を加えて口調を選ぶ</strong>
+              AIが知っておくべきことは追加の詳細欄に書きます。対象者、形式、必ず含めるポイント、文字数制限などです。次に口調（プロフェッショナル、フレンドリー、ユーモアのある、フォーマル）と、プロンプトに求めさせる詳細の量を選びます。
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-item-content">
+              <strong>生成してコピーする</strong>
+              「プロンプトを生成」を押し、結果を読んで「プロンプトをコピー」を押すとクリップボードにコピーされます。ChatGPT、Claude、Gemini、Midjourney、DALL-Eなど、どのAIツールにも貼り付けられます。最初のバージョンがしっくりこなければ、トピックや詳細レベルを変えてもう一度生成してください。費用はかかりません。
+            </div>
+          </li>
+        </ol>
+        <p class="content-paragraph">
+          ジェネレーターの下にあるすぐに使える例は、どう始めればよいかわからないときの良い出発点です。「この例を使う」をクリックすると完成したプロンプトが読み込まれるので、トピックを自分のものに変えて新しいバージョンを生成してください。すべてお使いのデバイス上のテンプレートから作られるので、クレジットも制限もアカウントもありません。
+        </p>
+      </section>
+
+      <!-- Section 2: 良いプロンプトの条件 -->
+      <section class="content-section">
+        <h2 class="content-heading">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h7" />
+          </svg>
+          良いプロンプトの条件
+        </h2>
+        <p class="content-paragraph">
+          良いプロンプトには5つの要素があります。1つでも欠けるとAIは推測しなければならず、5つすべてがそろえば結果はほとんど修正不要になります。このジェネレーターは5つすべてを自動で追加しますが、知っておくことでより良いトピックや追加の詳細が書けるようになります。
+        </p>
+        <p class="content-paragraph">
+          <strong>1. 明確なタスク。</strong> 何をしてほしいのかをはっきり言います。書く、説明する、要約する、比較する、翻訳する、修正する、列挙する、などです。「ガイドを書いて」はタスクですが、「ギリシャについて教えて」はタスクではありません。AIには歴史、食べ物、ビーチ、ホテルのどれがほしいのかわからないからです。
+        </p>
+        <p class="content-paragraph">
+          <strong>2. 役割。</strong> AIに専門家として振る舞ってもらうこと — 獣医師、シニア開発者、マーケティングの専門家など — で答えの焦点が定まります。役割は、知識のレベル、語彙、視点を一言で決めます。
+        </p>
+        <p class="content-paragraph">
+          <strong>3. 背景情報。</strong> AIが推測できない背景を与えます。結果が誰のためなのか、何に使うのか、必ず含めるべき事実は何か。「初めて訪れる人向け」のガイドと「経験豊富なハイカー向け」のガイドでは内容がまったく違います。
+        </p>
+        <p class="content-paragraph">
+          <strong>4. 口調と形式。</strong> 口調は結果の印象を決め、形式は見た目を決めます。フレンドリーな口調かフォーマルな口調か、答えはリストか表か、短い段落か、ステップごとのガイドかを指定してください。形式を指定しないと、AIは適当に選びます。
+        </p>
+        <p class="content-paragraph">
+          <strong>5. 制限と例。</strong> 文字数制限、項目数、希望する文体の例を1つ示すだけで、残りの推測のほとんどがなくなります。「200語以内」や「例を3つ挙げて」と指定すれば、漠然とした答えが使えるものに変わります。
+        </p>
+        <div class="formula-box">
+          <div class="formula-expression">
+            良いプロンプト = 明確なタスク + 役割 + 背景情報 + 口調 + 形式
+          </div>
+          <div class="formula-explanation">
+            弱い例：「犬について書いて。」<br>
+            強い例：「獣医師として振る舞ってください。初めて犬を飼う人のために、子犬への餌やりについて、給餌スケジュールと避けるべき食べ物を含めた詳細で親しみやすいガイドを書いてください。」
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: プロンプトの種類の解説 -->
+      <section class="content-section">
+        <h2 class="content-heading">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          プロンプトの種類の解説
+        </h2>
+        <p class="content-paragraph">
+          AIツールが違えば、必要なプロンプトも違います。テキストのプロンプトは言葉を求め、画像のプロンプトは見えるものを描写しなければならず、コードのプロンプトは言語、入力、期待される出力を指定しなければなりません。だからこそ、このジェネレーターは汎用的なフォーム1つではなく、種類ごとに専用のテンプレートを用意しています。
+        </p>
+        <div class="example-cards-grid">
+          <div class="example-card">
+            <h4 class="example-card-title">1. テキスト / ChatGPT</h4>
+            <p class="example-card-body">
+              記事、ガイド、メール、要約、説明向けです。これらのプロンプトは役割、トピック、構成を指定するので、チャットボットはバラバラな段落ではなく整理された文章を返します。
+            </p>
+          </div>
+          <div class="example-card">
+            <h4 class="example-card-title">2. 画像</h4>
+            <p class="example-card-body">
+              Midjourney、DALL-E、その他の画像ツール向けです。これらのプロンプトは被写体、構図、光、色、スタイルを視覚的に詳しく描写します。画像ツールはあなたが描写したものしか描けないからです。
+            </p>
+          </div>
+          <div class="example-card">
+            <h4 class="example-card-title">3. コード</h4>
+            <p class="example-card-body">
+              コーディングアシスタント向けです。これらのプロンプトはタスク、言語、期待される動作、例外的なケースを指定し、コメントと短い説明を求めるので、コードは見た目だけでなく実際に使えるものになります。
+            </p>
+          </div>
+          <div class="example-card">
+            <h4 class="example-card-title">4. SNS</h4>
+            <p class="example-card-body">
+              投稿、キャプション、スレッド向けです。これらのプロンプトはフック、引き付ける言葉、行動喚起、ハッシュタグを求めます。これらこそ、投稿が読まれるかスクロールで通り過ぎられるかを決める要素です。
+            </p>
+          </div>
+          <div class="example-card">
+            <h4 class="example-card-title">5. 物語 / 創作</h4>
+            <p class="example-card-body">
+              短編小説、場面、登場人物向けです。これらのプロンプトは目標を持つ登場人物を設定し、緊張感を加え、満足のいく結末を求めるので、物語が脱線しません。
+            </p>
+          </div>
+          <div class="example-card">
+            <h4 class="example-card-title">6. ビジネス / マーケティング</h4>
+            <p class="example-card-body">
+              ランディングページ、広告、商品説明、メール向けです。これらのプロンプトは対象者とメリットを指定し、行動喚起で締めます。何も求めないマーケティング文案が何かを売ることはめったにないからです。
+            </p>
+          </div>
+        </div>
+        <p class="content-paragraph">
+          どの種類にも共通するコツが1つあります。最初の答えのあと、最初からやり直すのではなく、AIにフォローアップで返信することです。「もっと短くして」「例をあと3つ挙げて」「もっと簡単な言葉で」といった指示で同じ結果を磨き上げることができ、フォローアップのほうが新しいプロンプトを一から書くより時間を節約できます。
+        </p>
+      </section>
+
+      <!-- Section 4: Frequently Asked Questions (FAQ) -->
+      <section class="content-section">
+        <h2 class="content-heading">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          よくある質問（FAQ）
+        </h2>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-question">このプロンプト生成ツールはAIを使っていますか？</summary>
+            <div class="faq-answer">
+              いいえ。プロンプトは内蔵テンプレートからお使いのデバイス上で組み立てられます。AIサービスは呼び出されず、アカウントも不要で、入力した内容がサーバーに送られることもありません。だからこそ、このツールは完全に無料で、利用制限もありません。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">良いAIプロンプトとは何ですか？</summary>
+            <div class="faq-answer">
+              良いプロンプトは明確なタスクを示し、背景情報を与え、口調を決め、結果がどうあるべきかを伝えます。たとえば「犬について書いて」と書く代わりに、「獣医師として振る舞ってください。初めて犬を飼う人のために、子犬への餌やりについて、給餌スケジュールと避けるべき食べ物を含めた詳細で親しみやすいガイドを書いてください」と書きます。プロンプトが具体的であるほど、答えも良くなります。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">生成されたプロンプトはChatGPT、Midjourney、その他のAIツールで使えますか？</summary>
+            <div class="faq-answer">
+              はい。コピーボタンでプロンプトをコピーし、ChatGPT、Claude、Gemini、Midjourney、DALL-Eなど、どのAIツールにも貼り付けることができます。テキストのプロンプトはチャットボット、画像のプロンプトは画像生成ツール、コードのプロンプトはコーディングアシスタントに最適です。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">私のトピックは保存されたり、どこかに送信されたりしますか？</summary>
+            <div class="faq-answer">
+              いいえ。AllToolsDailyは完全にブラウザ上で動作します。トピックや追加の詳細は、プロンプトを作るためにあなた自身のデバイス上でのみ使われ、アップロードも保存もサーバーへの送信もされません。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">AIプロンプト生成ツールは本当に無料ですか？</summary>
+            <div class="faq-answer">
+              はい、100%無料で、登録不要、制限なし、隠れた費用もありません。プロンプトは有料のAIサービスを呼び出すのではなく、お使いのデバイス上のテンプレートから作られるので、課金するものが何もないのです。
+            </div>
+          </details>
+        </div>
+      </section>
+
+    </article>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand-logo" style="color: #ffffff;">
+            <div class="brand-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <span class="brand-name">All<span style="color: #60a5fa;">Tools</span>Daily</span>
+          </a>
+          <p>
+            AllToolsDailyは、金融、生産性、教育のための無料で軽量、プライバシーに配慮したオンライン計算機とユーティリティを提供しています。
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">人気のツール</h4>
+          <ul class="footer-links">
+            <li><a href="age-calculator.html">年齢計算機</a></li>
+            <li><a href="bmi-calculator.html">BMIトラッカー</a></li>
+            <li><a href="loan-calculator.html">ローン返済額計算機</a></li>
+            <li><a href="password-generator.html">パスワード生成ツール</a></li>
+            <li><a href="word-counter.html">文字数カウンター</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">ユーティリティ</h4>
+          <ul class="footer-links">
+            <li><a href="percentage-calculator.html">パーセント計算機</a></li>
+            <li><a href="discount-calculator.html">割引計算機</a></li>
+            <li><a href="unit-converter.html">単位変換ツール</a></li>
+            <li><a href="date-calculator.html">日付の差分計算</a></li>
+            <li><a href="case-converter.html">文字ケース変換ツール</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">法務・情報</h4>
+          <ul class="footer-links">
+            <li><a href="../about.html">私たちについて</a></li>
+            <li><a href="../contact.html">お問い合わせ</a></li>
+            <li><a href="../privacy-policy.html">プライバシーポリシー</a></li>
+            <li><a href="../terms.html">利用規約</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 AllToolsDaily. All rights reserved. どなたでも無料で使えるオンラインユーティリティ。</p>
+        <div class="footer-lang-select">
+          <span>言語:</span>
+          <a href="../index.html">English</a> |
+          <a href="../es/index.html">Español</a> |
+          <a href="../de/index.html">Deutsch</a> |
+          <a href="../fr/index.html">Français</a> |
+          <a href="../pt/index.html">Português</a> |
+          <a href="../it/index.html">Italiano</a> |
+          <a href="../ru/index.html">Русский</a> |
+          <a href="../nl/index.html">Nederlands</a> |
+          <a href="../pl/index.html">Polski</a> |
+          <a href="../sv/index.html">Svenska</a> |
+          <a href="../no/index.html">Norsk</a> |
+          <a href="../da/index.html">Dansk</a> |
+          <a href="../fi/index.html">Suomi</a> |
+          <a href="../id/index.html">Bahasa Indonesia</a> |
+          <a href="../tr/index.html">Türkçe</a> |
+          <a href="../vi/index.html">Tiếng Việt</a> |
+          <a href="../th/index.html">ไทย</a> |
+          <a href="../ms/index.html">Bahasa Melayu</a> |
+          <a href="../tl/index.html">Filipino</a> |
+          <a href="../hi/index.html">हिन्दी</a> |
+          <a href="../ur/index.html">اردو</a> |
+          <a href="../ar/index.html">العربية</a> |
+          <a href="../fa/index.html">فارسی</a> |
+          <a href="../he/index.html">עברית</a> |
+          <a href="index.html" style="color: #60a5fa;">日本語</a> |
+          <a href="../ko/index.html">한국어</a> |
+          <a href="../zh/index.html">简体中文</a> |
+          <a href="../zh-TW/index.html">繁體中文</a> |
+          <a href="../el/index.html">Ελληνικά</a> |
+          <a href="../cs/index.html">Čeština</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Embedded Standalone Engine (Zero External Dependencies) -->
+  <script>
+  (function() {
+    var mobileToggle = document.querySelector('.mobile-nav-toggle');
+    var navLinks = document.querySelector('.nav-links');
+    if (mobileToggle && navLinks) {
+      mobileToggle.addEventListener('click', function() {
+        navLinks.classList.toggle('active');
+      });
+    }
+
+    var typeSelect = document.getElementById('promptType');
+    var topicInput = document.getElementById('promptTopic');
+    var extraInput = document.getElementById('promptExtra');
+    var toneSelect = document.getElementById('promptTone');
+    var detailSelect = document.getElementById('promptDetail');
+    var outputBox = document.getElementById('promptOutput');
+    var resultsBox = document.getElementById('promptResultsBox');
+    var errorBox = document.getElementById('promptErrorBox');
+    var generateBtn = document.getElementById('generatePromptBtn');
+    var copyBtn = document.getElementById('copyPromptBtn');
+    var copyResultBtn = document.getElementById('copyResultBtn');
+    var clearBtn = document.getElementById('clearPromptBtn');
+    var wordCountEl = document.getElementById('promptWordCount');
+
+    var TONES = {
+      professional: 'プロフェッショナルで、明確かつ自信のある口調。',
+      friendly: '温かく親しみやすい、会話のような口調。',
+      funny: '軽やかでユーモアがあり、言葉遊びを交えた口調。',
+      formal: '格式ばった、正確で洗練された口調。'
+    };
+
+    var DETAILS = {
+      short: '回答は簡潔に、100語以内にしてください。',
+      detailed: '具体的な詳細、例、明確な構成を含めてください。',
+      very: '包括的に書いてください：背景、段階ごとの詳細、例を盛り込み、最後に明確なまとめで締めてください。'
+    };
+
+    var TEMPLATES = {
+      text: function(topic, extra, tone, detail) {
+        var p = '専門のライターとして振る舞ってください。次のテーマについて書いてください：' + topic + '。' + tone + ' ' + detail;
+        if (extra) p += ' ' + extra;
+        p += 'はじめに、要点、結論の順に明確な構成で答えてください。';
+        return p;
+      },
+      image: function(topic, extra, tone, detail) {
+        var p = '次のテーマの詳細な画像を作成してください：' + topic + '。' + tone.replace(/\.$/, '') + 'その雰囲気で描いてください。' + detail;
+        if (extra) p += ' ' + extra;
+        p += '構図、光、色、スタイルを鮮やかに詳しく描写してください。高画質でシャープなピントで描いてください。';
+        return p;
+      },
+      code: function(topic, extra, tone, detail) {
+        var p = 'シニアソフトウェア開発者として振る舞ってください。次のテーマのコードを書いてください：' + topic + '。' + tone + ' ' + detail;
+        if (extra) p += ' ' + extra;
+        p += '明確なコメントを付け、例外的なケースにも対応し、コードの仕組みを簡単に説明してください。';
+        return p;
+      },
+      social: function(topic, extra, tone, detail) {
+        var p = '次のテーマについてソーシャルメディアの投稿を書いてください：' + topic + '。' + tone + ' ' + detail;
+        if (extra) p += ' ' + extra;
+        p += '強いフックから始め、読者を引き付け、行動を促す呼びかけと関連するハッシュタグ3〜5個で締めてください。';
+        return p;
+      },
+      story: function(topic, extra, tone, detail) {
+        var p = '次のテーマについて物語を書いてください：' + topic + '。' + tone + ' ' + detail;
+        if (extra) p += ' ' + extra;
+        p += '登場人物に明確な目標を与え、緊張感を高め、満足のいく結末で締めてください。';
+        return p;
+      },
+      business: function(topic, extra, tone, detail) {
+        var p = 'マーケティングの専門家として振る舞ってください。次のテーマのマーケティング文案を書いてください：' + topic + '。' + tone + ' ' + detail;
+        if (extra) p += ' ' + extra;
+        p += '主なメリットを強調し、対象となる読者に直接語りかけ、強い行動喚起で締めてください。';
+        return p;
+      }
+    };
+
+    var EXAMPLES = {
+      'text-travel': '経験豊富な旅行ライターとして振る舞ってください。初めて訪れる人向けに、ギリシャの隠れたビーチについての詳細で親しみやすいガイドを書いてください。訪れるのに最適な時期、行き方、持ち物、各ビーチの地元のヒントを1つずつ紹介してください。',
+      'image-village': 'ギリシャの日の出時の小さな漁村のフォトリアリスティックな画像：白壁の家々、青いドームの教会、穏やかな港に浮かぶ木造の漁船、水面に漂う柔らかな金色の光とほのかな霧。広い構図、暖かい色、シャープなピント、細部まで精密に。',
+      'code-sales': 'シニアPython開発者として振る舞ってください。売上データのCSVファイルを読み込み、月ごとの合計売上を返す関数を書いてください。明確な変数名を使い、欠損値や空のファイルに対応し、各ステップを説明するコメントを付け、関数の呼び出し方の短い例も含めてください。',
+      'social-cake': '自家製レモンケーキのレシピについて、魅力的なInstagram投稿を書いてください。スクロールする人の目を止めるフックから始め、ケーキを鮮やかで感覚的な言葉で描写し、フォロワーに自分の焼き菓子の写真を共有してもらう呼びかけで締めてください。関連するハッシュタグを5個付けてください。',
+      'story-island': 'Write a short adventure story about a young sailor who discovers a mysterious island that appears on no map. Use a warm, friendly tone, build tension as the island\'s secret is revealed, and end with a surprising twist.',
+      'business-app': 'マーケティングの専門家として振る舞ってください。忙しい大人向けの新しいオンライン語学学習アプリの説得力のあるランディングページ文案を書いてください。1日10分のレッスンのメリットを強調し、以前挑戦して失敗した人に直接語りかけ、無料の初回レッスンを提供する強い行動喚起で締めてください。'
+    };
+
+    function showError(msg) {
+      if (errorBox) {
+        errorBox.textContent = msg;
+        errorBox.style.display = 'block';
+      }
+    }
+
+    function hideError() {
+      if (errorBox) {
+        errorBox.style.display = 'none';
+        errorBox.textContent = '';
+      }
+    }
+
+    function updateWordCount() {
+      if (!outputBox || !wordCountEl) return;
+      var txt = outputBox.value.trim();
+      var words = txt ? txt.split(/\s+/).length : 0;
+      wordCountEl.textContent = words + (words === 1 ? ' 語' : ' 語');
+    }
+
+    function setOutput(text) {
+      if (!outputBox) return;
+      outputBox.value = text;
+      updateWordCount();
+      if (resultsBox) {
+        resultsBox.classList.add('active');
+        resultsBox.style.display = 'block';
+      }
+    }
+
+    function generatePrompt() {
+      hideError();
+      var topic = topicInput ? topicInput.value.trim() : '';
+      if (!topic) {
+        showError('まずトピックを入力してください。例：ギリシャの旅行ガイド、コーヒーショップのロゴ、売上データを並べ替えるPython関数。');
+        if (topicInput) topicInput.focus();
+        return;
+      }
+      var type = typeSelect ? typeSelect.value : 'text';
+      var extra = extraInput ? extraInput.value.trim() : '';
+      var tone = TONES[toneSelect ? toneSelect.value : 'professional'] || TONES.professional;
+      var detail = DETAILS[detailSelect ? detailSelect.value : 'detailed'] || DETAILS.detailed;
+      var fn = TEMPLATES[type] || TEMPLATES.text;
+      setOutput(fn(topic, extra, tone, detail));
+    }
+
+    function copyTextWithFallback(txt, okMsg) {
+      if (!txt.trim()) {
+        showError('まだコピーできるものがありません。まず「プロンプトを生成」を押すか、下の例を読み込んでください。');
+        return;
+      }
+      hideError();
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt).then(function() {
+          alert(okMsg);
+        }).catch(function() {
+          prompt('コピー：', txt);
+        });
+      } else {
+        prompt('コピー：', txt);
+      }
+    }
+
+    if (generateBtn) {
+      generateBtn.addEventListener('click', generatePrompt);
+    }
+
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function() {
+        copyTextWithFallback(outputBox ? outputBox.value : '', 'プロンプトをクリップボードにコピーしました！');
+      });
+    }
+
+    if (copyResultBtn) {
+      copyResultBtn.addEventListener('click', function() {
+        copyTextWithFallback(outputBox ? outputBox.value : '', 'プロンプトをクリップボードにコピーしました！');
+      });
+    }
+
+    if (clearBtn) {
+      clearBtn.addEventListener('click', function() {
+        if (topicInput) topicInput.value = '';
+        if (extraInput) extraInput.value = '';
+        if (outputBox) outputBox.value = '';
+        hideError();
+        updateWordCount();
+        if (topicInput) topicInput.focus();
+      });
+    }
+
+    var exampleBtns = document.querySelectorAll('.example-use-btn');
+    for (var i = 0; i < exampleBtns.length; i++) {
+      exampleBtns[i].addEventListener('click', function() {
+        var key = this.getAttribute('data-example');
+        var text = EXAMPLES[key];
+        if (text) {
+          hideError();
+          setOutput(text);
+          if (outputBox) outputBox.focus();
+          outputBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      });
+    }
+
+    updateWordCount();
+  })();
+  </script>
+</body>
+</html>
