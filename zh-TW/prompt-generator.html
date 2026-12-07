@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 提示詞產生器 - 為 ChatGPT、圖片和程式碼建立更優質的提示詞 | AllToolsDaily</title>
+  <meta name="description" content="免費 AI 提示詞產生器：為 ChatGPT、圖片工具、程式碼、社群媒體、故事和行銷建立詳細、可直接使用的提示詞。以範本為基礎，100% 免費且注重隱私——無需註冊。">
+  <meta name="keywords" content="AI 提示詞產生器，ChatGPT 提示詞產生器，提示詞製作工具，圖片提示詞產生器，Midjourney 提示詞，程式碼提示詞產生器，免費提示詞工具">
+  <meta name="author" content="AllToolsDaily">
+  <meta name="robots" content="index, follow">
+
+  <!-- Canonical and Multilingual SEO hreflang -->
+  <link rel="canonical" href="https://alltoolsdaily.com/zh-TW/prompt-generator.html">
+  <link rel="alternate" hreflang="en" href="https://alltoolsdaily.com/prompt-generator.html">
+  <link rel="alternate" hreflang="es" href="https://alltoolsdaily.com/es/generador-de-prompts.html">
+  <link rel="alternate" hreflang="de" href="https://alltoolsdaily.com/de/prompt-generator.html">
+  <link rel="alternate" hreflang="fr" href="https://alltoolsdaily.com/fr/prompt-generator.html">
+  <link rel="alternate" hreflang="pt" href="https://alltoolsdaily.com/pt/prompt-generator.html">
+  <link rel="alternate" hreflang="it" href="https://alltoolsdaily.com/it/prompt-generator.html">
+  <link rel="alternate" hreflang="ru" href="https://alltoolsdaily.com/ru/prompt-generator.html">
+  <link rel="alternate" hreflang="nl" href="https://alltoolsdaily.com/nl/prompt-generator.html">
+  <link rel="alternate" hreflang="pl" href="https://alltoolsdaily.com/pl/prompt-generator.html">
+  <link rel="alternate" hreflang="sv" href="https://alltoolsdaily.com/sv/prompt-generator.html">
+  <link rel="alternate" hreflang="no" href="https://alltoolsdaily.com/no/prompt-generator.html">
+  <link rel="alternate" hreflang="da" href="https://alltoolsdaily.com/da/prompt-generator.html">
+  <link rel="alternate" hreflang="fi" href="https://alltoolsdaily.com/fi/prompt-generator.html">
+  <link rel="alternate" hreflang="id" href="https://alltoolsdaily.com/id/prompt-generator.html">
+  <link rel="alternate" hreflang="tr" href="https://alltoolsdaily.com/tr/prompt-generator.html">
+  <link rel="alternate" hreflang="vi" href="https://alltoolsdaily.com/vi/prompt-generator.html">
+  <link rel="alternate" hreflang="th" href="https://alltoolsdaily.com/th/prompt-generator.html">
+  <link rel="alternate" hreflang="ms" href="https://alltoolsdaily.com/ms/prompt-generator.html">
+  <link rel="alternate" hreflang="tl" href="https://alltoolsdaily.com/tl/prompt-generator.html">
+  <link rel="alternate" hreflang="hi" href="https://alltoolsdaily.com/hi/prompt-generator.html">
+  <link rel="alternate" hreflang="ur" href="https://alltoolsdaily.com/ur/prompt-generator.html">
+  <link rel="alternate" hreflang="ar" href="https://alltoolsdaily.com/ar/prompt-generator.html">
+  <link rel="alternate" hreflang="fa" href="https://alltoolsdaily.com/fa/prompt-generator.html">
+  <link rel="alternate" hreflang="he" href="https://alltoolsdaily.com/he/prompt-generator.html">
+  <link rel="alternate" hreflang="ja" href="https://alltoolsdaily.com/ja/prompt-generator.html">
+  <link rel="alternate" hreflang="ko" href="https://alltoolsdaily.com/ko/prompt-generator.html">
+  <link rel="alternate" hreflang="zh" href="https://alltoolsdaily.com/zh/prompt-generator.html">
+  <link rel="alternate" hreflang="zh-TW" href="https://alltoolsdaily.com/zh-TW/prompt-generator.html">
+  <link rel="alternate" hreflang="el" href="https://alltoolsdaily.com/el/prompt-generator.html">
+  <link rel="alternate" hreflang="cs" href="https://alltoolsdaily.com/cs/prompt-generator.html">
+  <link rel="alternate" hreflang="x-default" href="https://alltoolsdaily.com/prompt-generator.html">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alltoolsdaily.com/zh-TW/prompt-generator.html">
+  <meta property="og:title" content="AI 提示詞產生器 - 為 ChatGPT、圖片和程式碼提供更優質的提示詞">
+  <meta property="og:description" content="使用免費範本，在幾秒內建立詳細、可直接使用的 AI 提示詞。適用於 ChatGPT、圖片工具、程式碼、社群媒體和故事。">
+  <meta property="og:image" content="https://alltoolsdaily.com/og-prompt-generator.png">
+
+  <!-- Twitter Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI 提示詞產生器 | AllToolsDaily">
+  <meta name="twitter:description" content="為 ChatGPT、圖片工具、程式碼和社群媒體建立詳細的 AI 提示詞——免費範本，無需註冊，完全私密。">
+  <meta name="twitter:image" content="https://alltoolsdaily.com/og-prompt-generator.png">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="../style.css">
+
+  <!-- Structured Data JSON-LD (WebApplication & FAQPage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "AllToolsDaily AI 提示詞產生器",
+    "url": "https://alltoolsdaily.com/zh-TW/prompt-generator.html",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "All",
+    "browserRequirements": "需要 JavaScript。需要 HTML5。",
+    "description": "使用免費內建範本，為 ChatGPT、圖片產生器、程式碼助手、社群媒體、故事和行銷建立詳細、可直接使用的提示詞。所有操作都在您的瀏覽器中執行。",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "首頁",
+        "item": "https://alltoolsdaily.com/zh-TW/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "文字與寫作",
+        "item": "https://alltoolsdaily.com/#text"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "AI 提示詞產生器",
+        "item": "https://alltoolsdaily.com/zh-TW/prompt-generator.html"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "這個提示詞產生器使用 AI 嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不。提示詞是根據內建範本在您自己的裝置上組裝而成的。不會呼叫任何 AI 服務，不需要帳號，您輸入的任何內容也不會傳送到任何伺服器，這也是該工具完全免費且沒有任何使用限制的原因。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "什麼樣的 AI 提示詞才算好？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "好的提示詞會指明明確的任務、提供背景資訊、設定語氣，並說明結果應該是什麼樣子。例如，不要寫「寫關於狗的內容」，而要寫「請扮演一位獸醫。為首次養狗的人寫一份關於餵養幼犬的詳細友好指南，包括餵食時間表和應避免的食物。」提示詞越具體，答案就越好。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "生成的提示詞可以在 ChatGPT、Midjourney 和其他 AI 工具中使用嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "可以。使用複製按鈕複製提示詞，然後貼到 ChatGPT、Claude、Gemini、Midjourney、DALL-E 或任何其他 AI 工具中。文字提示詞最適合聊天機器人，圖片提示詞最適合圖片產生器，程式碼提示詞最適合程式設計助手。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "我的主題會被保存或傳送到任何地方嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不會。AllToolsDaily 完全在您的瀏覽器中執行。您的主題和補充細節僅在您自己的裝置上用於生成提示詞，絕不會上傳、儲存或傳送到任何伺服器。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "AI 提示詞產生器真的免費嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "是的，100% 免費，無需註冊，沒有限制，也沒有隱藏費用。因為提示詞是由您裝置上的範本生成的，而不是呼叫付費 AI 服務，所以沒有任何可收費的內容。"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="AllToolsDaily 首頁">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+        </div>
+        <span class="brand-name">All<span>Tools</span>Daily</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav aria-label="主導覽">
+        <ul class="nav-links">
+          <li><a href="index.html">所有工具</a></li>
+          <li><a href="age-calculator.html">年齡計算</a></li>
+          <li><a href="bmi-calculator.html">BMI 追蹤</a></li>
+          <li><a href="word-counter.html">字數統計</a></li>
+          <li><a href="../about.html">關於</a></li>
+        </ul>
+      </nav>
+
+      <!-- Language Switcher & Mobile Toggle -->
+      <div class="nav-actions">
+        <select id="langSelect" aria-label="選擇語言" onchange="window.location.href=this.value">
+          <option value="../prompt-generator.html">English</option>
+          <option value="../es/generador-de-prompts.html">Español</option>
+          <option value="../de/prompt-generator.html">Deutsch</option>
+          <option value="../fr/prompt-generator.html">Français</option>
+          <option value="../pt/prompt-generator.html">Português</option>
+          <option value="../it/prompt-generator.html">Italiano</option>
+          <option value="../ru/prompt-generator.html">Русский</option>
+          <option value="../nl/prompt-generator.html">Nederlands</option>
+          <option value="../pl/prompt-generator.html">Polski</option>
+          <option value="../tr/prompt-generator.html">Türkçe</option>
+          <option value="../hi/prompt-generator.html">हिन्दी</option>
+          <option value="../ur/prompt-generator.html">اردو</option>
+          <option value="../ar/prompt-generator.html">العربية</option>
+          <option value="../fa/prompt-generator.html">فارسی</option>
+          <option value="../id/prompt-generator.html">Bahasa Indonesia</option>
+          <option value="../vi/prompt-generator.html">Tiếng Việt</option>
+          <option value="../th/prompt-generator.html">ไทย</option>
+          <option value="../ms/prompt-generator.html">Bahasa Melayu</option>
+          <option value="../tl/prompt-generator.html">Filipino</option>
+          <option value="../ja/prompt-generator.html">日本語</option>
+          <option value="../ko/prompt-generator.html">한국어</option>
+          <option value="../zh/prompt-generator.html">简体中文</option>
+          <option value="prompt-generator.html" selected>繁體中文</option>
+          <option value="../el/prompt-generator.html">Ελληνικά</option>
+          <option value="../cs/prompt-generator.html">Čeština</option>
+          <option value="../sv/prompt-generator.html">Svenska</option>
+          <option value="../no/prompt-generator.html">Norsk</option>
+          <option value="../da/prompt-generator.html">Dansk</option>
+          <option value="../fi/prompt-generator.html">Suomi</option>
+          <option value="../he/prompt-generator.html">עברית</option>
+        </select>
+        <button class="mobile-nav-toggle" aria-label="切換導覽選單" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Breadcrumbs -->
+    <div class="page-top-nav">
+      <div class="container">
+        <ul class="breadcrumbs">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="index.html#text">文字與寫作</a></li>
+          <li aria-current="page">AI 提示詞產生器</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Tool Title Section -->
+    <section class="tool-header-section">
+      <div class="container">
+        <h1 class="tool-header-title">AI 提示詞產生器</h1>
+        <p class="tool-header-desc">
+          為 ChatGPT、圖片工具、程式碼助手、社群媒體、故事和行銷建立詳細、可直接使用的提示詞——選擇類型、描述主題，幾秒內即可複製一段精緻的提示詞。免費範本，無需註冊，所有操作都在您的裝置上執行。
+        </p>
+      </div>
+    </section>
+
+    <!-- Top Banner Ad Placeholder -->
+    <div class="container">
+      <div class="ad-slot ad-leaderboard" aria-label="橫幅廣告">
+        <span class="ad-slot-placeholder-text">回應式橫幅廣告（728x90）</span>
+      </div>
+    </div>
+
+    <!-- Main Widget & Sidebar Layout -->
+    <section class="container tool-layout-container">
+
+      <!-- Primary Tool Widget Column -->
+      <div>
+        <div class="tool-card-widget">
+
+          <div class="widget-form-grid">
+            <!-- 提示詞類型 -->
+            <div class="form-group">
+              <label for="promptType" class="form-label">
+                <span>提示詞類型</span>
+                <span class="label-hint">您希望 AI 做什麼？</span>
+              </label>
+              <select id="promptType" class="form-input">
+                <option value="text">文字 / ChatGPT</option>
+                <option value="image">圖片（Midjourney / DALL-E 風格）</option>
+                <option value="code">程式碼</option>
+                <option value="social">社群媒體貼文</option>
+                <option value="story">故事 / 創意寫作</option>
+                <option value="business">商業 / 行銷</option>
+              </select>
+              <span class="form-help">先選擇需要的提示詞類型，然後在下方描述您的主題。</span>
+            </div>
+
+            <!-- Topic -->
+            <div class="form-group">
+              <label for="promptTopic" class="form-label">
+                <span>主題或關鍵字</span>
+                <span class="label-hint">寫得越具體，結果越好</span>
+              </label>
+              <input type="text" id="promptTopic" class="form-input" placeholder="例如：希臘旅行指南、咖啡店標誌、用於整理銷售數據的 Python 函式……">
+              <span class="form-help">用幾個詞或一整句話寫出提示詞的主題。</span>
+            </div>
+
+            <!-- Extra Details -->
+            <div class="form-group">
+              <label for="promptExtra" class="form-label">
+                <span>補充細節（選填）</span>
+                <span class="label-hint">受眾、風格、語言、長度……</span>
+              </label>
+              <textarea id="promptExtra" class="form-input" rows="3" placeholder="例如：面向首次來訪者，語氣溫暖，不超過 200 個詞……" style="resize: vertical; line-height: 1.6;"></textarea>
+              <span class="form-help">AI 還需要了解的其他資訊——受眾、格式、必須包含的要點。</span>
+            </div>
+
+            <!-- Tone and 詳細程度 -->
+            <div class="form-group">
+              <label for="promptTone" class="form-label">
+                <span>語氣</span>
+                <span class="label-hint">結果應該聽起來是什麼樣的？</span>
+              </label>
+              <select id="promptTone" class="form-input">
+                <option value="professional">專業</option>
+                <option value="friendly">友好</option>
+                <option value="funny">幽默</option>
+                <option value="formal">正式</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="promptDetail" class="form-label">
+                <span>詳細程度</span>
+                <span class="label-hint">提示詞應該要求多詳細？</span>
+              </label>
+              <select id="promptDetail" class="form-input">
+                <option value="short">簡短</option>
+                <option value="detailed" selected>詳細</option>
+                <option value="very">非常詳細</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Error Alert Banner -->
+          <div id="promptErrorBox" style="display: none; background: var(--danger-light); color: var(--danger); padding: 0.85rem 1.25rem; border-radius: var(--radius-md); border-left: 4px solid var(--danger); margin: 1rem 0 1.5rem; font-size: 0.875rem; font-weight: 500;">
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="widget-actions">
+            <button type="button" id="generatePromptBtn" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+              生成提示詞
+            </button>
+            <button type="button" id="copyPromptBtn" class="btn btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              複製提示詞
+            </button>
+            <button type="button" id="clearPromptBtn" class="btn btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+              </svg>
+              清除
+            </button>
+          </div>
+
+          <!-- Generated Prompt Result Box -->
+          <div id="promptResultsBox" class="results-box active" style="display: block;">
+            <div class="results-header">
+              <span class="results-title">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                您的提示詞
+              </span>
+              <button type="button" id="copyResultBtn" class="btn btn-outline btn-sm" title="複製生成的提示詞">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                複製
+              </button>
+            </div>
+
+            <div class="form-group" style="margin-top: 1rem;">
+              <textarea id="promptOutput" class="form-input" rows="7" readonly placeholder="生成的提示詞將顯示在這裡。選擇類型、寫出主題，然後按「生成提示詞」。" style="resize: vertical; line-height: 1.6;"></textarea>
+            </div>
+
+            <p style="font-size: 0.8125rem; color: var(--text-muted); text-align: center; margin-top: 0.5rem;"><span id="promptWordCount">0 個詞</span> · 由您裝置上的範本生成——不使用任何 AI 服務，也不會傳送任何內容。</p>
+
+          </div>
+        </div>
+
+        <!-- 現成的示例提示詞 -->
+        <div class="tool-card-widget" style="margin-top: 1.5rem;">
+          <h2 style="font-size: 1.125rem; font-weight: 700; margin-bottom: 0.5rem;">現成的示例提示詞</h2>
+          <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 1rem;">點選任意示例，將其載入上方的產生器中。可以直接複製，也可以更換主題生成你自己的版本。</p>
+          <div class="example-cards-grid" id="examplePromptsGrid">
+            <div class="example-card">
+              <h4 class="example-card-title">文字：旅行指南</h4>
+              <p class="example-card-body">請扮演一位經驗豐富的旅行作家。為首次來訪者寫一份關於希臘隱秘海灘的詳細友好指南。內容包括最佳旅行時間、如何到達、需要攜帶什麼，以及每個海灘的一條當地小貼士。</p>
+              <button type="button" class="btn btn-outline btn-sm example-use-btn" data-example="text-travel">使用這個示例</button>
+            </div>
+            <div class="example-card">
+              <h4 class="example-card-title">圖片：漁村</h4>
+              <p class="example-card-body">一張希臘日出時分小漁村的照片級寫實圖像：白色的房屋、藍色圓頂教堂、平靜港灣中的木質漁船、水面上柔和的金色陽光與淡淡薄霧。構圖開闊、色彩溫暖、對焦銳利、細節豐富。</p>
+              <button type="button" class="btn btn-outline btn-sm example-use-btn" data-example="image-village">使用這個示例</button>
+            </div>
+            <div class="example-card">
+              <h4 class="example-card-title">程式碼：銷售報告</h4>
+              <p class="example-card-body">請扮演一位資深 Python 開發人員。編寫一個函式，讀取銷售數據的 CSV 檔案並回傳每月的總收入。請使用清晰的變數名稱，處理缺失值和空檔案，加入註解說明每一步，並附上一個呼叫該函式的簡短示例。</p>
+              <button type="button" class="btn btn-outline btn-sm example-use-btn" data-example="code-sales">使用這個示例</button>
+            </div>
+            <div class="example-card">
+              <h4 class="example-card-title">社群：檸檬蛋糕</h4>
+              <p class="example-card-body">請為一款自製檸檬蛋糕食譜寫一篇吸引人的 Instagram 貼文。開頭用一個讓人停下滑動的鉤子，用生動感性的語言描述蛋糕，最後以行動呼籲收尾，請粉絲分享他們自己的烘焙照片。再加上 5 個相關主題標籤。</p>
+              <button type="button" class="btn btn-outline btn-sm example-use-btn" data-example="social-cake">使用這個示例</button>
+            </div>
+            <div class="example-card">
+              <h4 class="example-card-title">故事：隱藏的島嶼</h4>
+              <p class="example-card-body">請寫一個短篇冒險故事，講述一位年輕水手發現了一座任何地圖上都沒有的神祕島嶼。請用溫暖友好的語氣，隨著島嶼秘密的揭開營造緊張感，最後以一個出人意料的轉折收尾。</p>
+              <button type="button" class="btn btn-outline btn-sm example-use-btn" data-example="story-island">使用這個示例</button>
+            </div>
+            <div class="example-card">
+              <h4 class="example-card-title">商業：語言學習應用程式</h4>
+              <p class="example-card-body">請扮演一位行銷專家。為一款面向忙碌成年人的全新線上語言學習應用程式撰寫有說服力的著陸頁文案。突顯每天 10 分鐘課程的優勢，直接面向那些曾經嘗試卻失敗的人，最後以提供免費第一堂課的強有力行動呼籲收尾。</p>
+              <button type="button" class="btn btn-outline btn-sm example-use-btn" data-example="business-app">使用這個示例</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar Column: Ad & Quick Links -->
+      <aside>
+        <!-- Sidebar Ad Placeholder -->
+        <div class="ad-slot ad-rectangle" aria-label="側邊欄廣告">
+          <span class="ad-slot-placeholder-text">側邊欄矩形廣告（300x250）</span>
+        </div>
+
+        <!-- Quick 工具集 Widget -->
+        <div style="background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.5rem; margin-top: 1.5rem;">
+          <h3 style="font-size: 1rem; font-weight: 700; margin-bottom: 1rem; color: var(--text-main);">相關計算機</h3>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.875rem;">
+            <li><a href="word-counter.html" style="display: flex; align-items: center; justify-content: space-between;">字數與字元統計 <span>→</span></a></li>
+            <li><a href="case-converter.html" style="display: flex; align-items: center; justify-content: space-between;">文字大小寫轉換器 <span>→</span></a></li>
+            <li><a href="lorem-ipsum-generator.html" style="display: flex; align-items: center; justify-content: space-between;">Lorem Ipsum 產生器 <span>→</span></a></li>
+            <li><a href="json-formatter.html" style="display: flex; align-items: center; justify-content: space-between;">JSON 格式化工具 <span>→</span></a></li>
+          </ul>
+        </div>
+      </aside>
+
+    </section>
+
+    <!-- Mid-Page In-Content Ad Placement -->
+    <div class="container">
+      <div class="ad-slot ad-in-content" aria-label="文章內廣告">
+        <span class="ad-slot-placeholder-text">回應式內容橫幅廣告（728x90 / 300x250）</span>
+      </div>
+    </div>
+
+    <!-- Rich Educational Content Guide (500+ Words for AdSense & SEO) -->
+    <article class="container educational-content">
+
+      <!-- Section 1: How to Use -->
+      <section class="content-section">
+        <h2 class="content-heading">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+          如何使用 AllToolsDaily AI 提示詞產生器
+        </h2>
+        <p class="content-paragraph">
+          含糊的提示詞只會得到含糊的答案。「寫關於狗的內容」與一個詳細、結構清晰的提示詞之間的差別，就是一段泛泛的文字與你真正需要的文本之間的差別。這個工具會為你建立那樣的詳細提示詞：選擇類型、描述主題、選擇語氣和詳細程度，然後複製一段精緻的提示詞，貼到任何 AI 工具中。無需註冊、無需等待，任何內容都不會離開你的瀏覽器。
+        </p>
+        <ol class="step-list">
+          <li class="step-item">
+            <div class="step-item-content">
+              <strong>選擇提示詞類型</strong>
+              選擇希望 AI 生成的內容：ChatGPT 文字、Midjourney 或 DALL-E 的圖片描述、程式碼、社群媒體貼文、故事，或商業與行銷文案。每種類型都有自己的範本，因此提示詞會要求得到正確類型的結果。
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-item-content">
+              <strong>描述您的主題</strong>
+              用幾個詞或一整句話寫出主題——越具體越好。「希臘旅行指南」就可以；「面向首次來訪者的希臘隱秘海灘旅行指南」則要好得多。
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-item-content">
+              <strong>添加補充細節並選擇語氣</strong>
+              在補充細節框中填寫 AI 需要了解的一切：受眾、格式、必須包含的要點，或字數限制。然後選擇語氣（專業、友好、幽默或正式），以及提示詞應要求的詳細程度。
+            </div>
+          </li>
+          <li class="step-item">
+            <div class="step-item-content">
+              <strong>生成並複製</strong>
+              按「生成提示詞」，閱讀結果，再按「複製提示詞」將其複製到剪貼簿。貼到 ChatGPT、Claude、Gemini、Midjourney、DALL-E 或任何其他 AI 工具中。如果第一版不太合適，可以更換主題或詳細程度重新生成——完全免費。
+            </div>
+          </li>
+        </ol>
+        <p class="content-paragraph">
+          產生器下方現成的示例是不知道如何開始時的良好起點。點選「使用這個示例」載入一段完整的提示詞，然後把主題換成你自己的，再生成一個新版本。所有內容都由你裝置上的範本生成，因此沒有點數、沒有限制，也不需要帳號。
+        </p>
+      </section>
+
+      <!-- Section 2: 什麼樣的提示詞才算好 -->
+      <section class="content-section">
+        <h2 class="content-heading">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h7" />
+          </svg>
+          什麼樣的提示詞才算好
+        </h2>
+        <p class="content-paragraph">
+          好的提示詞有五個要素。少了一個，AI 就只能猜測；五個齊全，結果通常幾乎不需要修改。這個產生器會自動為你加入全部五個要素，但了解它們能幫助你寫出更好的主題和補充細節。
+        </p>
+        <p class="content-paragraph">
+          <strong>1. 明確的任務。</strong> 準確說出你想要什麼：寫、解釋、總結、比較、翻譯、修改或列出。「寫一份指南」是一項任務；「告訴我關於希臘的事」則不是，因為 AI 無法判斷你想要的是歷史、美食、海灘還是飯店。
+        </p>
+        <p class="content-paragraph">
+          <strong>2. 一個角色。</strong> 讓 AI 扮演一位專家——獸醫、資深開發人員、行銷專家——可以讓答案更有針對性。一個角色用一句話就定下了知識水平、詞彙和視角。
+        </p>
+        <p class="content-paragraph">
+          <strong>3. 背景資訊。</strong> 提供 AI 猜不到的背景：結果是給誰的、用來做什麼，以及必須包含的事實。「面向首次來訪者」的指南與「面向經驗豐富的登山者」的指南讀起來完全不同。
+        </p>
+        <p class="content-paragraph">
+          <strong>4. 語氣和格式。</strong> 語氣決定結果聽起來如何；格式決定結果看起來如何。請說明你想要友好還是正式的語氣，以及答案應該是清單、表格、短段落還是分步指南。如果不指定格式，AI 會隨機選擇一種。
+        </p>
+        <p class="content-paragraph">
+          <strong>5. 限制和示例。</strong> 字數限制、要點數量，或一個你想要的風格示例，就能消除大部分剩餘的猜測。「不超過 200 個詞」或「給出三個示例」能把一個鬆散的答案變成可用的答案。
+        </p>
+        <div class="formula-box">
+          <div class="formula-expression">
+            優質提示詞 = 明確的任務 + 角色 + 背景資訊 + 語氣 + 格式
+          </div>
+          <div class="formula-explanation">
+            弱示例：「寫關於狗的內容。」<br>
+            強示例：「請扮演一位獸醫。為首次養狗的人寫一份關於餵養幼犬的詳細友好指南，包括餵食時間表和應避免的食物。」
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: 提示詞類型詳解 -->
+      <section class="content-section">
+        <h2 class="content-heading">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          提示詞類型詳解
+        </h2>
+        <p class="content-paragraph">
+          不同的 AI 工具需要不同類型的提示詞。文字提示詞要求的是文字；圖片提示詞必須描述看得見的內容；程式碼提示詞必須指明語言、輸入和預期輸出。正因如此，這個產生器為每種類型都準備了單獨的範本，而不是一個通用表單。
+        </p>
+        <div class="example-cards-grid">
+          <div class="example-card">
+            <h4 class="example-card-title">1. 文字 / ChatGPT</h4>
+            <p class="example-card-body">
+              適用於文章、指南、郵件、摘要和說明。這些提示詞會指明角色、主題和結構，因此聊天機器人回傳的是結構清晰的文字，而不是鬆散的段落。
+            </p>
+          </div>
+          <div class="example-card">
+            <h4 class="example-card-title">2. 圖片</h4>
+            <p class="example-card-body">
+              適用於 Midjourney、DALL-E 和其他圖片工具。這些提示詞會從視覺上詳細描述主體、構圖、光線、色彩和風格，因為圖片工具只能畫出你描述的內容。
+            </p>
+          </div>
+          <div class="example-card">
+            <h4 class="example-card-title">3. 程式碼</h4>
+            <p class="example-card-body">
+              適用於程式設計助手。這些提示詞會指明任務、語言、預期行為和邊界情況，並要求附上註解和簡短說明，因此程式碼不僅看起來合理，而且真正可用。
+            </p>
+          </div>
+          <div class="example-card">
+            <h4 class="example-card-title">4. 社群媒體</h4>
+            <p class="example-card-body">
+              適用於貼文、文案和長串貼文。這些提示詞會要求提供鉤子、引人入勝的措辭、行動呼籲和主題標籤——正是這些部分決定了一篇貼文是會被閱讀還是被一滑而過。
+            </p>
+          </div>
+          <div class="example-card">
+            <h4 class="example-card-title">5. 故事 / 創意寫作</h4>
+            <p class="example-card-body">
+              適用於短篇故事、場景和人物。這些提示詞會設定一個有目標的角色、加入緊張感，並要求一個令人滿意的結局，從而讓故事不偏離主線。
+            </p>
+          </div>
+          <div class="example-card">
+            <h4 class="example-card-title">6. 商業 / 行銷</h4>
+            <p class="example-card-body">
+              適用於著陸頁、廣告、產品描述和郵件。這些提示詞會指明受眾和優勢，並以行動呼籲收尾，因為不提出任何要求的行銷文案很少能賣出東西。
+            </p>
+          </div>
+        </div>
+        <p class="content-paragraph">
+          有一個習慣能讓每種類型都變得更好：在得到第一個答案後，不要從頭開始，而是用追問回覆 AI。「讓它更短一點」、「再給出三個示例」或「用更簡單的詞」，都能優化同一個結果，而且每次追問都比從頭寫一個新提示詞更省時間。
+        </p>
+      </section>
+
+      <!-- Section 4: Frequently Asked Questions (FAQ) -->
+      <section class="content-section">
+        <h2 class="content-heading">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          常見問題（FAQ）
+        </h2>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-question">這個提示詞產生器使用 AI 嗎？</summary>
+            <div class="faq-answer">
+              不。提示詞是根據內建範本在您自己的裝置上組裝而成的。不會呼叫任何 AI 服務，不需要帳號，您輸入的任何內容也不會傳送到任何伺服器，這也是該工具完全免費且沒有任何使用限制的原因。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">什麼樣的 AI 提示詞才算好？</summary>
+            <div class="faq-answer">
+              好的提示詞會指明明確的任務、提供背景資訊、設定語氣，並說明結果應該是什麼樣子。例如，不要寫「寫關於狗的內容」，而要寫「請扮演一位獸醫。為首次養狗的人寫一份關於餵養幼犬的詳細友好指南，包括餵食時間表和應避免的食物。」提示詞越具體，答案就越好。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">生成的提示詞可以在 ChatGPT、Midjourney 和其他 AI 工具中使用嗎？</summary>
+            <div class="faq-answer">
+              可以。使用複製按鈕複製提示詞，然後貼到 ChatGPT、Claude、Gemini、Midjourney、DALL-E 或任何其他 AI 工具中。文字提示詞最適合聊天機器人，圖片提示詞最適合圖片產生器，程式碼提示詞最適合程式設計助手。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">我的主題會被保存或傳送到任何地方嗎？</summary>
+            <div class="faq-answer">
+              不會。AllToolsDaily 完全在您的瀏覽器中執行。您的主題和補充細節僅在您自己的裝置上用於生成提示詞，絕不會上傳、儲存或傳送到任何伺服器。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">AI 提示詞產生器真的免費嗎？</summary>
+            <div class="faq-answer">
+              是的，100% 免費，無需註冊，沒有限制，也沒有隱藏費用。因為提示詞是由您裝置上的範本生成的，而不是呼叫付費 AI 服務，所以沒有任何可收費的內容。
+            </div>
+          </details>
+        </div>
+      </section>
+
+    </article>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand-logo" style="color: #ffffff;">
+            <div class="brand-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <span class="brand-name">All<span style="color: #60a5fa;">Tools</span>Daily</span>
+          </a>
+          <p>
+            AllToolsDaily 提供免費、輕量且注重隱私的線上計算機與工具，涵蓋金融、生產力與教育領域。
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">熱門工具</h4>
+          <ul class="footer-links">
+            <li><a href="age-calculator.html">年齡計算機</a></li>
+            <li><a href="bmi-calculator.html">BMI 追蹤</a></li>
+            <li><a href="loan-calculator.html">貸款 EMI 計算機</a></li>
+            <li><a href="password-generator.html">密碼產生器</a></li>
+            <li><a href="word-counter.html">字數統計</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">工具集</h4>
+          <ul class="footer-links">
+            <li><a href="percentage-calculator.html">百分比計算機</a></li>
+            <li><a href="discount-calculator.html">折扣計算機</a></li>
+            <li><a href="unit-converter.html">單位換算器</a></li>
+            <li><a href="date-calculator.html">日期差距</a></li>
+            <li><a href="case-converter.html">文字大小寫轉換器</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">法律與資訊</h4>
+          <ul class="footer-links">
+            <li><a href="../about.html">關於我們</a></li>
+            <li><a href="../contact.html">聯絡我們</a></li>
+            <li><a href="../privacy-policy.html">隱私權政策</a></li>
+            <li><a href="../terms.html">服務條款</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 AllToolsDaily。版權所有。免費線上工具，人人可用。</p>
+        <div class="footer-lang-select">
+          <span>語言：</span>
+          <a href="../index.html">English</a> |
+          <a href="../es/index.html">Español</a> |
+          <a href="../de/index.html">Deutsch</a> |
+          <a href="../fr/index.html">Français</a> |
+          <a href="../pt/index.html">Português</a> |
+          <a href="../it/index.html">Italiano</a> |
+          <a href="../ru/index.html">Русский</a> |
+          <a href="../nl/index.html">Nederlands</a> |
+          <a href="../pl/index.html">Polski</a> |
+          <a href="../tr/index.html">Türkçe</a> |
+          <a href="../hi/index.html">हिन्दी</a> |
+          <a href="../ur/index.html">اردو</a> |
+          <a href="../ar/index.html">العربية</a> |
+          <a href="../fa/index.html">فارسی</a> |
+          <a href="../id/index.html">Bahasa Indonesia</a> |
+          <a href="../vi/index.html">Tiếng Việt</a> |
+          <a href="../th/index.html">ไทย</a> |
+          <a href="../ms/index.html">Bahasa Melayu</a> |
+          <a href="../tl/index.html">Filipino</a> |
+          <a href="../ja/index.html">日本語</a> |
+          <a href="../ko/index.html">한국어</a> |
+          <a href="../zh/index.html">简体中文</a> |
+          <a href="index.html" style="color: #60a5fa;">繁體中文</a> |
+          <a href="../el/index.html">Ελληνικά</a> |
+          <a href="../cs/index.html">Čeština</a> |
+          <a href="../sv/index.html">Svenska</a> |
+          <a href="../no/index.html">Norsk</a> |
+          <a href="../da/index.html">Dansk</a> |
+          <a href="../fi/index.html">Suomi</a> |
+          <a href="../he/index.html">עברית</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Embedded Standalone Engine (Zero External Dependencies) -->
+  <script>
+  (function() {
+    var mobileToggle = document.querySelector('.mobile-nav-toggle');
+    var navLinks = document.querySelector('.nav-links');
+    if (mobileToggle && navLinks) {
+      mobileToggle.addEventListener('click', function() {
+        navLinks.classList.toggle('active');
+      });
+    }
+
+    var typeSelect = document.getElementById('promptType');
+    var topicInput = document.getElementById('promptTopic');
+    var extraInput = document.getElementById('promptExtra');
+    var toneSelect = document.getElementById('promptTone');
+    var detailSelect = document.getElementById('promptDetail');
+    var outputBox = document.getElementById('promptOutput');
+    var resultsBox = document.getElementById('promptResultsBox');
+    var errorBox = document.getElementById('promptErrorBox');
+    var generateBtn = document.getElementById('generatePromptBtn');
+    var copyBtn = document.getElementById('copyPromptBtn');
+    var copyResultBtn = document.getElementById('copyResultBtn');
+    var clearBtn = document.getElementById('clearPromptBtn');
+    var wordCountEl = document.getElementById('promptWordCount');
+
+    var TONES = {
+      professional: '使用專業、清晰、自信的語氣。',
+      friendly: '使用溫暖、友好、對話式的語氣。',
+      funny: '使用輕鬆幽默、帶有巧妙雙關的語氣。',
+      formal: '使用正式、準確、精緻的語氣。'
+    };
+
+    var DETAILS = {
+      short: '請保持答案簡潔，不超過 100 個詞。',
+      detailed: '請包含具體的細節、示例和清晰的結構。',
+      very: '請全面展開：涵蓋背景、逐步細節和示例，最後以清晰的總結收尾。'
+    };
+
+    var TEMPLATES = {
+      text: function(topic, extra, tone, detail) {
+        var p = '請扮演一位專家作家。寫一篇關於以下主題的文章：' + topic + '。' + tone + ' ' + detail;
+        if (extra) p += ' ' + extra;
+        p += '請用清晰的引言、要點和結論來組織答案。';
+        return p;
+      },
+      image: function(topic, extra, tone, detail) {
+        var p = '請為以下主題創作一幅詳細的圖像：' + topic + '。' + tone.replace(/\.$/, '') + '以這樣的氛圍呈現。' + detail;
+        if (extra) p += ' ' + extra;
+        p += '請生動詳細地描述構圖、光線、色彩和風格。以高畫質、清晰對焦呈現。';
+        return p;
+      },
+      code: function(topic, extra, tone, detail) {
+        var p = '請扮演一位資深軟體開發人員。為以下主題編寫程式碼：' + topic + '。' + tone + ' ' + detail;
+        if (extra) p += ' ' + extra;
+        p += '請附上清晰的註解，處理邊界情況，並簡要說明程式碼的運作原理。';
+        return p;
+      },
+      social: function(topic, extra, tone, detail) {
+        var p = '請為以下主題寫一篇社群媒體貼文：' + topic + '。' + tone + ' ' + detail;
+        if (extra) p += ' ' + extra;
+        p += '請以有力的開頭吸引讀者，保持內容引人入勝，最後以行動呼籲和 3-5 個相關主題標籤收尾。';
+        return p;
+      },
+      story: function(topic, extra, tone, detail) {
+        var p = '請為以下主題寫一個故事：' + topic + '。' + tone + ' ' + detail;
+        if (extra) p += ' ' + extra;
+        p += '請給角色明確的目標，營造緊張感，並以令人滿意的結局收尾。';
+        return p;
+      },
+      business: function(topic, extra, tone, detail) {
+        var p = '請扮演一位行銷專家。為以下主題撰寫行銷文案：' + topic + '。' + tone + ' ' + detail;
+        if (extra) p += ' ' + extra;
+        p += '請突顯主要優勢，直接面向目標受眾，並以強有力的行動呼籲收尾。';
+        return p;
+      }
+    };
+
+    var EXAMPLES = {
+      'text-travel': '請扮演一位經驗豐富的旅行作家。為首次來訪者寫一份關於希臘隱秘海灘的詳細友好指南。內容包括最佳旅行時間、如何到達、需要攜帶什麼，以及每個海灘的一條當地小貼士。',
+      'image-village': '一張希臘日出時分小漁村的照片級寫實圖像：白色的房屋、藍色圓頂教堂、平靜港灣中的木質漁船、水面上柔和的金色陽光與淡淡薄霧。構圖開闊、色彩溫暖、對焦銳利、細節豐富。',
+      'code-sales': '請扮演一位資深 Python 開發人員。編寫一個函式，讀取銷售數據的 CSV 檔案並回傳每月的總收入。請使用清晰的變數名稱，處理缺失值和空檔案，加入註解說明每一步，並附上一個呼叫該函式的簡短示例。',
+      'social-cake': '請為一款自製檸檬蛋糕食譜寫一篇吸引人的 Instagram 貼文。開頭用一個讓人停下滑動的鉤子，用生動感性的語言描述蛋糕，最後以行動呼籲收尾，請粉絲分享他們自己的烘焙照片。再加上 5 個相關主題標籤。',
+      'story-island': 'Write a short adventure story about a young sailor who discovers a mysterious island that appears on no map. Use a warm, friendly tone, build tension as the island\'s secret is revealed, and end with a surprising twist.',
+      'business-app': '請扮演一位行銷專家。為一款面向忙碌成年人的全新線上語言學習應用程式撰寫有說服力的著陸頁文案。突顯每天 10 分鐘課程的優勢，直接面向那些曾經嘗試卻失敗的人，最後以提供免費第一堂課的強有力行動呼籲收尾。'
+    };
+
+    function showError(msg) {
+      if (errorBox) {
+        errorBox.textContent = msg;
+        errorBox.style.display = 'block';
+      }
+    }
+
+    function hideError() {
+      if (errorBox) {
+        errorBox.style.display = 'none';
+        errorBox.textContent = '';
+      }
+    }
+
+    function updateWordCount() {
+      if (!outputBox || !wordCountEl) return;
+      var txt = outputBox.value.trim();
+      var words = txt ? txt.split(/\s+/).length : 0;
+      wordCountEl.textContent = words + (words === 1 ? ' 個詞' : ' 個詞');
+    }
+
+    function setOutput(text) {
+      if (!outputBox) return;
+      outputBox.value = text;
+      updateWordCount();
+      if (resultsBox) {
+        resultsBox.classList.add('active');
+        resultsBox.style.display = 'block';
+      }
+    }
+
+    function generatePrompt() {
+      hideError();
+      var topic = topicInput ? topicInput.value.trim() : '';
+      if (!topic) {
+        showError('請先寫一個主題。例如：希臘旅行指南、咖啡店標誌，或用於整理銷售數據的 Python 函式。');
+        if (topicInput) topicInput.focus();
+        return;
+      }
+      var type = typeSelect ? typeSelect.value : 'text';
+      var extra = extraInput ? extraInput.value.trim() : '';
+      var tone = TONES[toneSelect ? toneSelect.value : 'professional'] || TONES.professional;
+      var detail = DETAILS[detailSelect ? detailSelect.value : 'detailed'] || DETAILS.detailed;
+      var fn = TEMPLATES[type] || TEMPLATES.text;
+      setOutput(fn(topic, extra, tone, detail));
+    }
+
+    function copyTextWithFallback(txt, okMsg) {
+      if (!txt.trim()) {
+        showError('還沒有可複製的內容。請先按「生成提示詞」，或在下方載入一個示例。');
+        return;
+      }
+      hideError();
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt).then(function() {
+          alert(okMsg);
+        }).catch(function() {
+          prompt('複製：', txt);
+        });
+      } else {
+        prompt('複製：', txt);
+      }
+    }
+
+    if (generateBtn) {
+      generateBtn.addEventListener('click', generatePrompt);
+    }
+
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function() {
+        copyTextWithFallback(outputBox ? outputBox.value : '', '提示詞已複製到剪貼簿！');
+      });
+    }
+
+    if (copyResultBtn) {
+      copyResultBtn.addEventListener('click', function() {
+        copyTextWithFallback(outputBox ? outputBox.value : '', '提示詞已複製到剪貼簿！');
+      });
+    }
+
+    if (clearBtn) {
+      clearBtn.addEventListener('click', function() {
+        if (topicInput) topicInput.value = '';
+        if (extraInput) extraInput.value = '';
+        if (outputBox) outputBox.value = '';
+        hideError();
+        updateWordCount();
+        if (topicInput) topicInput.focus();
+      });
+    }
+
+    var exampleBtns = document.querySelectorAll('.example-use-btn');
+    for (var i = 0; i < exampleBtns.length; i++) {
+      exampleBtns[i].addEventListener('click', function() {
+        var key = this.getAttribute('data-example');
+        var text = EXAMPLES[key];
+        if (text) {
+          hideError();
+          setOutput(text);
+          if (outputBox) outputBox.focus();
+          outputBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      });
+    }
+
+    updateWordCount();
+  })();
+  </script>
+</body>
+</html>
