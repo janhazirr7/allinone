@@ -58,6 +58,35 @@
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="../style.css">
+  <style>
+    /* Copy confirmation toast (Prompt Generator only) */
+    .copy-toast {
+      position: fixed;
+      left: 50%;
+      bottom: 2rem;
+      transform: translateX(-50%) translateY(1rem);
+      background: #1e293b;
+      color: #ffffff;
+      padding: 0.75rem 1.25rem;
+      border-radius: 0.5rem;
+      font-size: 0.95rem;
+      line-height: 1.4;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      z-index: 9999;
+      max-width: 90vw;
+      text-align: center;
+    }
+    .copy-toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    .copy-toast.error {
+      background: #b91c1c;
+    }
+  </style>
 
   <!-- Structured Data JSON-LD (WebApplication & FAQPage) -->
   <script type="application/ld+json">
@@ -713,6 +742,8 @@
     </div>
   </footer>
 
+  <div id="copyToast" class="copy-toast" role="status" aria-live="polite"></div>
+
   <!-- Embedded Standalone Engine (Zero External Dependencies) -->
   <script>
   (function() {
@@ -846,20 +877,41 @@
       setOutput(fn(topic, extra, tone, detail));
     }
 
-    function copyTextWithFallback(txt, okMsg) {
+    var toastEl = document.getElementById('copyToast');
+    var toastTimer = null;
+
+    function showToast(msg, isError) {
+      if (!toastEl) { alert(msg); return; }
+      toastEl.textContent = msg;
+      toastEl.classList.toggle('error', !!isError);
+      toastEl.classList.add('show');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(function() {
+        toastEl.classList.remove('show');
+      }, 2000);
+    }
+
+    function copyTextWithFallback(txt, okMsg, failMsg) {
       if (!txt.trim()) {
         showError('Zatím není co kopírovat. Nejprve stiskněte Vygenerovat prompt, nebo níže načtěte příklad.');
         return;
       }
       hideError();
+      function copyFailed() {
+        if (outputBox) {
+          outputBox.focus();
+          outputBox.select();
+        }
+        showToast(failMsg, true);
+      }
       if (navigator.clipboard) {
         navigator.clipboard.writeText(txt).then(function() {
-          alert(okMsg);
+          showToast(okMsg, false);
         }).catch(function() {
-          prompt('Kopírovat:', txt);
+          copyFailed();
         });
       } else {
-        prompt('Kopírovat:', txt);
+        copyFailed();
       }
     }
 
@@ -869,13 +921,13 @@
 
     if (copyBtn) {
       copyBtn.addEventListener('click', function() {
-        copyTextWithFallback(outputBox ? outputBox.value : '', 'Prompt zkopírován do schránky!');
+        copyTextWithFallback(outputBox ? outputBox.value : '', 'Prompt zkopírován do schránky!', 'Automatické kopírování se nezdařilo. Vyberte text a zkopírujte ho ručně.');
       });
     }
 
     if (copyResultBtn) {
       copyResultBtn.addEventListener('click', function() {
-        copyTextWithFallback(outputBox ? outputBox.value : '', 'Prompt zkopírován do schránky!');
+        copyTextWithFallback(outputBox ? outputBox.value : '', 'Prompt zkopírován do schránky!', 'Automatické kopírování se nezdařilo. Vyberte text a zkopírujte ho ručně.');
       });
     }
 
